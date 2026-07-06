@@ -1,0 +1,1481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will Power Valuers &amp; Surveyors — Certified Property Valuation, Kasubi Kampala</title>
+
+<!-- ============================================================
+     SEO: meta description + Open Graph + Twitter Card
+     NOTE: og:url and canonical below use a placeholder domain.
+     Replace https://www.willpowervaluers.example/ with the real
+     domain once the site is live, then remove this comment.
+     ============================================================ -->
+<meta name="description" content="Will Power Valuers and Surveyors is a certified property valuation practice based in Kasubi, Kampala, offering mortgage, insurance, rating, compensation, probate and open-market valuations, backed by land surveying, titling and advisory services.">
+<link rel="canonical" href="https://www.willpowervaluers.example/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Will Power Valuers and Surveyors">
+<meta property="og:title" content="Will Power Valuers &amp; Surveyors — Certified Property Valuation, Kasubi Kampala">
+<meta property="og:description" content="Certified property valuation in Kampala — mortgage, insurance, rating, compensation, probate and open-market valuations, backed by land surveying and advisory work.">
+<meta property="og:url" content="https://www.willpowervaluers.example/">
+<meta property="og:locale" content="en_UG">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Will Power Valuers &amp; Surveyors — Certified Property Valuation">
+<meta name="twitter:description" content="Certified property valuation in Kampala, backed by a real land survey.">
+
+<!-- ============================================================
+     Local business structured data (schema.org).
+     Verify/complete openingHours and priceRange before publishing;
+     placeholders below must not be left in the live site unedited.
+     ============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Will Power Valuers and Surveyors",
+  "image": "https://www.willpowervaluers.example/logo.png",
+  "telephone": ["+256778988978", "+256750626164"],
+  "email": "willpowervs@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Ashi City Mall, 3rd Floor, Benin Suite, Along Kimera Road",
+    "addressLocality": "Kasubi, Kampala",
+    "addressCountry": "UG"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 0.3326341,
+    "longitude": 32.5566075
+  },
+  "areaServed": "Kampala, Uganda",
+  "url": "https://www.willpowervaluers.example/",
+  "priceRange": "Contact for quote"
+}
+</script>
+
+<link id="wpFavicon" rel="icon" href="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBTAA7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --wine:#7A1F3D;
+    --wine-dark:#551329;
+    --wine-soft:rgba(122,31,61,0.08);
+    --navy:#1C2951;
+    --navy-light:#2C3E70;
+    --red:#D62839;
+    --parchment:#F7F0E6;
+    --parchment-alt:#EFE4D2;
+    --ink:#2A241F;
+    --ink-soft:#5B5147;
+    --brass:#AD8A52;
+    --brass-text:#7A5F32; /* darker than --brass so mega-menu labels meet WCAG AA (4.5:1) on parchment; --brass itself (2.84:1) stays reserved for non-text decoration */
+    --line:rgba(42,36,31,0.14);
+    --font-display:'Fraunces', serif;
+    --font-body:'Inter', sans-serif;
+    --font-mono:'IBM Plex Mono', monospace;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  *,*::before,*::after{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0; background:var(--parchment); color:var(--ink);
+    font-family:var(--font-body); font-size:16px; line-height:1.6;
+    -webkit-font-smoothing:antialiased; overflow-x:hidden;
+  }
+  img{ max-width:100%; display:block; }
+  a{ color:inherit; text-decoration:none; }
+  ul{ list-style:none; margin:0; padding:0; }
+  h1,h2,h3{ font-family:var(--font-display); margin:0; }
+  p{ margin:0; }
+  button{ font-family:inherit; cursor:pointer; }
+  section{ position:relative; }
+  .wp-icon{ width:26px; height:26px; stroke:currentColor; fill:none; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+  .wp-container{ max-width:1200px; margin:0 auto; padding:0 28px; }
+  .wp-eyebrow{
+    font-family:var(--font-mono); font-size:0.78rem; letter-spacing:0.14em; text-transform:uppercase;
+    color:var(--wine); display:flex; align-items:center; gap:10px;
+  }
+  .wp-eyebrow::before{ content:""; width:26px; height:1px; background:var(--wine); display:inline-block; }
+  a:focus-visible, button:focus-visible{ outline:3px solid var(--red); outline-offset:3px; }
+
+  /* reveal-on-scroll */
+  .reveal{ opacity:0; transform:translateY(22px); transition:opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+  .reveal.is-visible{ opacity:1; transform:translateY(0); }
+  .reveal-stagger.is-visible > *{ animation:none; }
+  @media (prefers-reduced-motion: reduce){
+    .reveal{ opacity:1; transform:none; transition:none; }
+  }
+
+  /* ================= HEADER ================= */
+  .wp-header{
+    position:fixed; top:0; left:0; right:0; z-index:200;
+    background:rgba(247,240,230,0.94); backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .wp-header__inner{ display:flex; align-items:center; justify-content:space-between; padding:12px 28px; max-width:1200px; margin:0 auto; }
+  .wp-brand{ display:flex; align-items:center; gap:12px; }
+  .wp-brand img{ height:40px; width:auto; }
+  .wp-nav{ display:flex; align-items:center; gap:8px; }
+  .wp-nav__links{ display:flex; align-items:center; gap:4px; }
+  .wp-nav__links > li{ position:relative; }
+  .wp-nav__links > li > a, .wp-nav__links > li > button.wp-nav-trigger{
+    display:flex; align-items:center; gap:6px;
+    font-size:0.92rem; font-weight:500; color:var(--ink);
+    padding:10px 14px; background:none; border:none;
+  }
+  .wp-chevron{ width:11px; height:11px; stroke:currentColor; fill:none; stroke-width:2; transition:transform 0.25s var(--ease); }
+  .has-mega:hover .wp-chevron, .has-dropdown:hover .wp-chevron{ transform:rotate(180deg); }
+
+  /* mega menu */
+  .wp-mega{
+    position:absolute; top:calc(100% + 14px); left:50%; transform:translateX(-50%) translateY(8px);
+    width:620px; background:var(--parchment); border:1px solid var(--line); border-radius:10px;
+    box-shadow:0 24px 48px rgba(28,41,81,0.18);
+    padding:26px; display:grid; grid-template-columns:1fr 1fr 0.75fr; gap:24px;
+    opacity:0; visibility:hidden; transition:opacity 0.22s var(--ease), transform 0.22s var(--ease), visibility 0.22s;
+    z-index:50;
+  }
+  .has-mega:hover .wp-mega, .has-mega:focus-within .wp-mega{ opacity:1; visibility:visible; transform:translateX(-50%) translateY(0); }
+  .wp-mega h4{ font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--brass-text); margin-bottom:12px; }
+  .wp-mega ul{ display:flex; flex-direction:column; gap:2px; }
+  .wp-mega a{
+    display:flex; align-items:center; gap:10px; padding:8px 10px; border-radius:6px;
+    font-size:0.87rem; color:var(--ink); white-space:nowrap;
+  }
+  .wp-mega a:hover{ background:var(--parchment-alt); color:var(--wine); }
+  .wp-mega-icon{ width:30px; height:30px; border-radius:9px; display:flex; align-items:center; justify-content:center; flex-shrink:0; transition:transform 0.2s var(--ease); }
+  .wp-mega-icon svg{ width:16px; height:16px; fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+  .wp-mega-col--valuation .wp-mega-icon{ background:var(--wine-soft); }
+  .wp-mega-col--valuation .wp-mega-icon svg{ stroke:var(--wine); }
+  .wp-mega-col--service .wp-mega-icon{ background:rgba(28,41,81,0.07); }
+  .wp-mega-col--service .wp-mega-icon svg{ stroke:var(--navy); }
+  .wp-mega a:hover .wp-mega-icon{ transform:scale(1.08); }
+  .wp-mega__cta{
+    background:var(--navy); border-radius:8px; padding:18px; display:flex; flex-direction:column; gap:10px; justify-content:center;
+  }
+  .wp-mega__cta p{ color:var(--parchment); font-size:0.85rem; line-height:1.45; }
+  .wp-mega__cta a{ font-size:0.82rem; font-weight:600; color:#fff; background:var(--wine); padding:9px 12px; border-radius:5px; text-align:center; }
+
+  /* simple dropdown */
+  .wp-dropdown{
+    position:absolute; top:calc(100% + 14px); left:0; min-width:210px;
+    background:var(--parchment); border:1px solid var(--line); border-radius:10px;
+    box-shadow:0 24px 48px rgba(28,41,81,0.18); padding:10px;
+    opacity:0; visibility:hidden; transform:translateY(8px);
+    transition:opacity 0.22s var(--ease), transform 0.22s var(--ease), visibility 0.22s; z-index:50;
+  }
+  .has-dropdown:hover .wp-dropdown, .has-dropdown:focus-within .wp-dropdown{ opacity:1; visibility:visible; transform:translateY(0); }
+  .wp-dropdown a{ display:block; padding:10px 12px; border-radius:6px; font-size:0.88rem; }
+  .wp-dropdown a:hover{ background:var(--parchment-alt); color:var(--wine); }
+
+  .wp-header__actions{ display:flex; align-items:center; gap:12px; margin-left:10px; }
+
+  /* search */
+  .wp-search-toggle{ width:38px; height:38px; border-radius:50%; border:1.5px solid var(--line); background:none; display:flex; align-items:center; justify-content:center; cursor:pointer; flex-shrink:0; transition:background 0.2s ease, border-color 0.2s ease; }
+  .wp-search-toggle:hover{ background:var(--parchment-alt); border-color:var(--wine); }
+  .wp-search-toggle svg{ width:18px; height:18px; fill:none; stroke:var(--navy); stroke-width:2; stroke-linecap:round; }
+  .wp-search-overlay{
+    position:fixed; inset:0; z-index:300; background:rgba(28,41,81,0.55); backdrop-filter:blur(2px);
+    display:flex; align-items:flex-start; justify-content:center; padding:12vh 20px 20px;
+  }
+  .wp-search-overlay[hidden]{ display:none; }
+  .wp-search-panel{ background:var(--parchment); border-radius:12px; width:100%; max-width:560px; max-height:70vh; display:flex; flex-direction:column; box-shadow:0 30px 60px rgba(0,0,0,0.3); overflow:hidden; }
+  .wp-search-panel__row{ display:flex; align-items:center; gap:12px; padding:18px 20px; border-bottom:1px solid var(--line); flex-shrink:0; }
+  .wp-search-panel__icon{ width:19px; height:19px; fill:none; stroke:var(--ink-soft); stroke-width:2; stroke-linecap:round; flex-shrink:0; }
+  .wp-search-panel__row input{ flex:1; border:none; background:none; font-size:1.05rem; color:var(--ink); font-family:var(--font-body); outline:none; }
+  .wp-search-panel__row input::placeholder{ color:var(--ink-soft); opacity:0.6; }
+  #searchClose{ border:none; background:none; font-size:1.4rem; line-height:1; color:var(--ink-soft); cursor:pointer; padding:4px 8px; flex-shrink:0; }
+  #searchClose:hover{ color:var(--wine); }
+  .wp-search-results{ overflow-y:auto; padding:8px; }
+  .wp-search-results li{ list-style:none; }
+  .wp-search-results a{ display:block; padding:12px 14px; border-radius:8px; color:var(--ink); font-size:0.94rem; }
+  .wp-search-results a:hover, .wp-search-results a.is-active{ background:var(--parchment-alt); color:var(--wine); }
+  .wp-search-results .grp{ font-family:var(--font-mono); font-size:0.7rem; text-transform:uppercase; letter-spacing:0.05em; color:var(--ink-soft); display:block; }
+  .wp-search-empty{ padding:24px 20px; text-align:center; color:var(--ink-soft); font-size:0.9rem; }
+  .wp-search-empty[hidden]{ display:none; }
+
+  /* live chat (WhatsApp) */
+  .wp-live-chat{
+    position:fixed; right:24px; bottom:24px; z-index:250;
+    display:flex; align-items:center; gap:0; background:#0e6b60; color:var(--parchment);
+    border-radius:999px; box-shadow:0 10px 28px rgba(0,0,0,0.25); text-decoration:none;
+    padding:14px; overflow:hidden; max-width:52px; transition:max-width 0.35s var(--ease), padding 0.35s var(--ease);
+  }
+  .wp-live-chat:hover, .wp-live-chat:focus-visible{ max-width:220px; padding:14px 20px 14px 14px; }
+  .wp-live-chat svg{ width:24px; height:24px; fill:var(--parchment); stroke:none; flex-shrink:0; }
+  .wp-live-chat__label{ white-space:nowrap; font-size:0.9rem; font-weight:600; margin-left:10px; opacity:0; transition:opacity 0.25s ease 0.1s; }
+  .wp-live-chat:hover .wp-live-chat__label, .wp-live-chat:focus-visible .wp-live-chat__label{ opacity:1; }
+  .wp-live-chat__pulse{
+    position:absolute; inset:0; border-radius:999px; border:2px solid #0e6b60; opacity:0;
+  }
+  @media (prefers-reduced-motion: no-preference){
+    .wp-live-chat__pulse{ animation:liveChatPulse 2.4s ease-out infinite; }
+  }
+  @keyframes liveChatPulse{
+    0%{ opacity:0.6; transform:scale(1); }
+    100%{ opacity:0; transform:scale(1.6); }
+  }
+  @media (max-width:600px){
+    .wp-live-chat{ right:16px; bottom:16px; }
+  }
+  .wp-btn{ display:inline-flex; align-items:center; gap:8px; padding:11px 20px; border-radius:3px; font-size:0.88rem; font-weight:600; border:1.5px solid transparent; background:transparent; white-space:nowrap; transition:background 0.2s ease, transform 0.15s ease; }
+  .wp-btn:active{ transform:scale(0.97); }
+  .wp-btn--primary{ background:var(--wine); color:var(--parchment); }
+  .wp-btn--primary:hover{ background:var(--wine-dark); }
+  .wp-btn--ghost{ border-color:var(--navy); color:var(--navy); background:transparent; }
+  .wp-btn--ghost:hover{ background:var(--navy); color:var(--parchment); }
+  .wp-btn--whatsapp{ background:#0e6b60; color:#fff; }
+  .wp-btn--whatsapp:hover{ background:#0a5148; }
+  .wp-btn--outline-light{ border-color:rgba(247,240,230,0.5); color:var(--parchment); background:transparent; }
+  .wp-btn--outline-light:hover{ background:rgba(247,240,230,0.12); }
+  .wp-btn:disabled{ opacity:0.4; cursor:not-allowed; }
+
+  .wp-menu-toggle{ display:none; background:none; border:none; padding:6px; }
+  .wp-menu-toggle span{ display:block; width:24px; height:2px; background:var(--ink); margin:5px 0; transition:transform 0.25s ease, opacity 0.25s ease; }
+  .wp-menu-toggle.is-active span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+  .wp-menu-toggle.is-active span:nth-child(2){ opacity:0; }
+  .wp-menu-toggle.is-active span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+
+  /* mobile menu */
+  .wp-mobile-menu{ display:none; flex-direction:column; background:var(--parchment); border-top:1px solid var(--line); max-height:0; overflow:hidden; transition:max-height 0.35s var(--ease); }
+  .wp-mobile-menu.is-open{ display:flex; max-height:80vh; overflow-y:auto; }
+  .wp-mobile-item{ border-bottom:1px solid var(--line); }
+  .wp-mobile-item > a, .wp-mobile-item > button{ width:100%; text-align:left; display:flex; justify-content:space-between; align-items:center; padding:16px 28px; font-weight:500; background:none; border:none; font-size:0.95rem; color:var(--ink); }
+  .wp-mobile-sub{ max-height:0; overflow:hidden; transition:max-height 0.3s var(--ease); background:var(--parchment-alt); }
+  .wp-mobile-sub.is-open{ max-height:600px; }
+  .wp-mobile-sub a{ display:block; padding:12px 40px; font-size:0.88rem; border-bottom:1px solid var(--line); }
+  .wp-mobile-item .wp-chevron{ transition:transform 0.25s ease; }
+  .wp-mobile-item button.is-open .wp-chevron{ transform:rotate(180deg); }
+  .wp-mobile-cta{ padding:18px 28px; display:flex; gap:10px; }
+
+  /* ================= HERO ================= */
+  .wp-hero{ padding:150px 0 0; background:radial-gradient(ellipse at 82% 8%, rgba(122,31,61,0.08), transparent 55%), var(--parchment); overflow:hidden; }
+  .wp-hero__inner{ display:grid; grid-template-columns:1.05fr 0.95fr; gap:50px; align-items:center; padding-bottom:60px; }
+  .wp-hero h1{ font-size:clamp(2.1rem, 4vw, 3.3rem); font-weight:600; line-height:1.08; color:var(--navy); margin:18px 0 22px; letter-spacing:-0.01em; }
+  .wp-hero h1 em{ font-style:italic; color:var(--wine); font-weight:500; }
+  .wp-hero p.wp-tagline{ font-family:var(--font-mono); font-size:0.92rem; font-weight:600; color:var(--wine); letter-spacing:0.01em; margin-bottom:16px; }
+  .wp-hero p.wp-lead{ font-size:1.08rem; color:var(--ink-soft); max-width:48ch; margin-bottom:34px; }
+  .wp-hero__ctas{ display:flex; gap:14px; flex-wrap:wrap; }
+  .wp-hero__figure{ position:relative; }
+  .wp-float{ animation:float 5s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-10px);} }
+  @media (prefers-reduced-motion: reduce){ .wp-float{ animation:none; } }
+
+  .wp-city{ width:100%; height:auto; overflow:visible; }
+  .wp-city .grid-line{ stroke:var(--brass); stroke-opacity:0.22; stroke-width:1; }
+  .wp-city .city-ground{ stroke:var(--ink-soft); stroke-width:1.4; opacity:0.35; }
+
+  /* isometric-style buildings: front/side/top faces give a simple 3D block
+     impression without a WebGL dependency, keeping the file lightweight
+     and reliable across browsers */
+  .wp-city .bld3d-front{ fill:rgba(28,41,81,0.07); stroke:var(--navy); stroke-width:1.6; }
+  .wp-city .bld3d-side{ fill:rgba(28,41,81,0.16); stroke:var(--navy); stroke-width:1.2; }
+  .wp-city .bld3d-top{ fill:rgba(28,41,81,0.24); stroke:var(--navy); stroke-width:1.2; }
+  .wp-city .bld3d-window{ fill:var(--brass); fill-opacity:0.55; stroke:var(--navy); stroke-width:0.8; transition:fill-opacity 0.3s ease; }
+  .wp-city .bld3d:hover .bld3d-window{ fill-opacity:0.85; }
+  .wp-city .bld3d:hover .bld3d-front{ fill:rgba(122,31,61,0.06); }
+  .wp-city .bld3d{ cursor:pointer; }
+
+  @media (prefers-reduced-motion: no-preference){
+    .anim-rise{ opacity:0; transform:translateY(36px); animation:cityRise 0.7s cubic-bezier(.2,.9,.3,1) forwards; }
+  }
+  @media (prefers-reduced-motion: reduce){ .anim-rise{ opacity:1; transform:none; } }
+  @keyframes cityRise{ to{ opacity:1; transform:translateY(0); } }
+
+  /* location markers: a pin + pulsing ring, plus one certification badge
+     marker reusing the site's stamp/checkmark motif */
+  .city-marker{ cursor:pointer; }
+  .marker-pin{ fill:var(--wine); stroke:var(--parchment); stroke-width:1.2; }
+  .marker-pin-dot{ fill:var(--parchment); }
+  .marker-badge-ring{ fill:none; stroke:var(--red); stroke-width:1.6; }
+  .marker-badge-fill{ fill:var(--red); }
+  .marker-badge-check{ fill:none; stroke:var(--parchment); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+  .marker-stem{ stroke:var(--ink-soft); stroke-width:1.2; opacity:0.5; }
+  .marker-pulse{ fill:none; stroke:var(--red); stroke-width:1.4; opacity:0; transform-origin:center; }
+  .city-marker:hover .marker-pin{ fill:var(--wine-dark); }
+  .city-marker:hover .marker-badge-fill{ fill:var(--wine-dark); }
+  .city-marker:focus-visible{ outline:2px solid var(--wine); outline-offset:3px; border-radius:50%; }
+
+  @media (prefers-reduced-motion: no-preference){
+    .anim-marker{ opacity:0; transform-box:fill-box; transform-origin:center bottom; }
+    .anim-marker{ animation:markerDrop 0.5s cubic-bezier(.2,1.4,.4,1) forwards; }
+    .marker-pulse{ animation:markerPulse 2.6s ease-out infinite; }
+  }
+  @media (prefers-reduced-motion: reduce){ .anim-marker{ opacity:1; } .marker-pulse{ display:none; } }
+  @keyframes markerDrop{ from{ opacity:0; transform:translateY(-14px) scale(0.6); } to{ opacity:1; transform:translateY(0) scale(1); } }
+  @keyframes markerPulse{
+    0%{ opacity:0.55; stroke-width:2; transform:scale(0.3); }
+    80%{ opacity:0; transform:scale(2.6); }
+    100%{ opacity:0; transform:scale(2.6); }
+  }
+  .wp-hero-caption{ font-size:0.86rem; color:var(--ink-soft); margin-top:14px; min-height:1.4em; }
+
+  /* marquee ticker */
+  .wp-ticker{ background:var(--navy); overflow:hidden; padding:14px 0; border-top:1px solid rgba(247,240,230,0.12); border-bottom:1px solid rgba(247,240,230,0.12); }
+  .wp-ticker__track{ display:flex; gap:48px; width:max-content; animation:tickerScroll 32s linear infinite; }
+  @media (prefers-reduced-motion: reduce){ .wp-ticker__track{ animation:none; } }
+  .wp-ticker__track span{ font-family:var(--font-mono); font-size:0.82rem; letter-spacing:0.08em; color:#C7CEE0; white-space:nowrap; display:flex; align-items:center; gap:10px; }
+  .wp-ticker__track span::before{ content:"◆"; color:var(--red); font-size:0.6rem; }
+  @keyframes tickerScroll{ from{ transform:translateX(0);} to{ transform:translateX(-50%);} }
+
+  /* stats strip */
+  .wp-stats{ padding:56px 0; background:var(--parchment); border-bottom:1px solid var(--line); }
+  .wp-stats__grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:30px; text-align:center; }
+  .wp-stat .num{ font-family:var(--font-display); font-size:2.6rem; font-weight:600; color:var(--wine); display:block; }
+  .wp-stat .label{ font-family:var(--font-mono); font-size:0.78rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--ink-soft); margin-top:6px; }
+
+  /* section head reused */
+  .wp-section-head{ max-width:660px; margin-bottom:50px; }
+  .wp-section-head h2{ font-size:clamp(1.7rem,3vw,2.3rem); color:var(--navy); margin:14px 0 12px; }
+  .wp-section-head p{ color:var(--ink-soft); font-size:1.02rem; }
+  .wp-section-head.center{ margin-left:auto; margin-right:auto; text-align:center; }
+  .wp-section-head.center .wp-eyebrow{ justify-content:center; }
+  .wp-section-head.center .wp-eyebrow::before{ display:none; }
+
+  /* ================= VALUATION SPOTLIGHT ================= */
+  .wp-valuation{ padding:100px 0; background:var(--parchment-alt); border-bottom:1px solid var(--line); }
+  .wp-valuation__grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  .wp-valuation-card{ background:var(--parchment-alt); padding:30px 26px; display:flex; flex-direction:column; gap:12px; scroll-margin-top:110px; transition:background 0.5s ease; }
+  .wp-valuation-card:hover{ background:var(--parchment); }
+  .wp-service-image{ width:60px; height:60px; flex-shrink:0; }
+  .wp-service-image svg{ width:100%; height:100%; display:block; }
+  .wp-service-image .badge-fg{ fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  .wp-service-image .badge-accent{ fill:var(--red); }
+  .wp-service-image .badge-accent-line{ stroke:var(--red); stroke-width:2; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  .wp-valuation-card .wp-service-image .badge-bg{ fill:var(--wine-soft); }
+  .wp-valuation-card .wp-service-image .badge-fg{ stroke:var(--wine); }
+  .wp-service .wp-service-image .badge-bg{ fill:rgba(28,41,81,0.06); }
+  .wp-service .wp-service-image .badge-fg{ stroke:var(--navy); }
+  .wp-valuation-card:hover .wp-service-image, .wp-service:hover .wp-service-image{ transform:scale(1.05); }
+  .wp-service-image{ transition:transform 0.3s var(--ease); }
+  .wp-valuation-card h3{ font-size:1.1rem; color:var(--navy); font-weight:600; }
+  .wp-valuation-card p{ color:var(--ink-soft); font-size:0.92rem; }
+  .wp-flash{ animation:flashHi 1.2s ease; }
+  @keyframes flashHi{ 0%{ background:var(--wine-soft); } 100%{ background:transparent; } }
+
+  /* ================= OTHER SERVICES ================= */
+  .wp-services{ padding:100px 0; background:var(--parchment); }
+  .wp-services__grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+  .wp-service{ border:1px solid var(--line); border-radius:8px; padding:26px 22px; display:flex; flex-direction:column; gap:12px; transition:transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s ease; scroll-margin-top:110px; }
+  .wp-service:hover{ transform:translateY(-5px); box-shadow:0 18px 34px rgba(28,41,81,0.1); border-color:var(--wine); }
+  .wp-service h3{ font-size:1rem; color:var(--navy); font-weight:600; }
+  .wp-service p{ color:var(--ink-soft); font-size:0.88rem; }
+
+  /* ================= WIZARD ================= */
+  .wp-wizard-section{ padding:100px 0; background:var(--navy); color:var(--parchment); }
+  .wp-wizard-section .wp-eyebrow{ color:#E8B7C4; }
+  .wp-wizard-section .wp-eyebrow::before{ background:#E8B7C4; }
+  .wp-wizard-section .wp-section-head h2{ color:var(--parchment); }
+  .wp-wizard-section .wp-section-head p{ color:#C7CEE0; }
+  .wp-wizard{ background:rgba(247,240,230,0.06); border:1px solid rgba(247,240,230,0.16); border-radius:12px; padding:40px; max-width:760px; margin:0 auto; }
+  .wp-wizard__progress{ display:flex; align-items:center; gap:6px; margin-bottom:34px; }
+  .wp-wizard__bar{ flex:1; height:4px; background:rgba(247,240,230,0.16); border-radius:2px; overflow:hidden; }
+  .wp-wizard__bar-fill{ height:100%; background:var(--red); width:20%; transition:width 0.4s var(--ease); }
+  .wp-wizard__step-label{ font-family:var(--font-mono); font-size:0.76rem; color:#C7CEE0; white-space:nowrap; }
+  .wp-wizard__viewport{ overflow:hidden; }
+  .wp-wizard__track{ display:flex; transition:transform 0.45s var(--ease); }
+  .wp-wizard__panel{ flex:0 0 100%; padding:4px 2px; }
+  .wp-wizard__panel h3{ font-size:1.3rem; color:var(--parchment); margin-bottom:6px; }
+  .wp-wizard__panel .hint{ color:#C7CEE0; font-size:0.9rem; margin-bottom:22px; }
+  .wp-wizard__consent{ color:#C7CEE0; font-size:0.8rem; margin-top:16px; line-height:1.5; }
+  .wp-choice-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+  .wp-choice{
+    border:1.5px solid rgba(247,240,230,0.22); border-radius:8px; padding:16px 18px;
+    background:rgba(247,240,230,0.04); color:var(--parchment); text-align:left;
+    display:flex; align-items:center; gap:12px; font-size:0.92rem; font-weight:500;
+    transition:border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
+  }
+  .wp-choice .wp-icon{ color:#E8B7C4; flex-shrink:0; }
+  .wp-choice:hover{ border-color:#E8B7C4; transform:translateY(-2px); }
+  .wp-choice.is-selected{ border-color:var(--red); background:rgba(214,40,57,0.14); }
+  .wp-wizard__field{ display:flex; flex-direction:column; gap:6px; margin-bottom:18px; }
+  .wp-wizard__field label{ font-size:0.84rem; font-weight:600; color:var(--parchment); }
+  .wp-wizard__field input, .wp-wizard__field textarea{
+    font-family:var(--font-body); font-size:0.95rem; padding:12px 14px; border-radius:5px;
+    border:1.5px solid rgba(247,240,230,0.22); background:rgba(247,240,230,0.06); color:var(--parchment);
+  }
+  .wp-wizard__field input::placeholder, .wp-wizard__field textarea::placeholder{ color:#8b93b3; }
+  .wp-wizard__field input:focus, .wp-wizard__field textarea:focus{ outline:none; border-color:var(--red); }
+  .wp-wizard__field textarea{ min-height:90px; resize:vertical; }
+  .wp-summary{ background:rgba(247,240,230,0.06); border:1px solid rgba(247,240,230,0.16); border-radius:8px; padding:20px; display:flex; flex-direction:column; gap:10px; margin-bottom:20px; }
+  .wp-summary__row{ display:flex; justify-content:space-between; gap:16px; font-size:0.9rem; border-bottom:1px dashed rgba(247,240,230,0.14); padding-bottom:8px; }
+  .wp-summary__row:last-child{ border-bottom:none; padding-bottom:0; }
+  .wp-summary__row .k{ font-family:var(--font-mono); font-size:0.74rem; letter-spacing:0.05em; text-transform:uppercase; color:#C7CEE0; }
+  .wp-summary__row .v{ color:var(--parchment); font-weight:500; text-align:right; }
+  .wp-summary__vwrap{ display:flex; align-items:center; gap:8px; justify-content:flex-end; text-align:right; }
+  .wp-summary__edit{ background:none; border:none; color:#9FD8CC; font-family:var(--font-mono); font-size:0.72rem; text-transform:uppercase; letter-spacing:0.05em; cursor:pointer; padding:0; text-decoration:underline; text-underline-offset:2px; flex-shrink:0; }
+  .wp-summary__edit:hover, .wp-summary__edit:focus-visible{ color:var(--parchment); }
+  .wp-wizard__nav{ display:flex; justify-content:space-between; align-items:center; margin-top:26px; gap:12px; }
+  .wp-wizard__error{ color:#F4A9B4; font-size:0.84rem; min-height:1.2em; margin-top:10px; }
+
+  /* ================= PROCESS ================= */
+  .wp-process{ padding:100px 0; }
+  .wp-process__steps{ display:grid; grid-template-columns:repeat(4,1fr); gap:0; position:relative; margin-top:20px; }
+  .wp-process__steps::before{ content:""; position:absolute; top:26px; left:6%; right:6%; height:1px; background:repeating-linear-gradient(to right, var(--brass) 0 8px, transparent 8px 14px); }
+  .wp-step{ padding:0 20px; position:relative; }
+  .wp-step__num{ width:52px; height:52px; border-radius:50%; background:var(--parchment); border:2px solid var(--wine); color:var(--wine); display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-weight:500; font-size:1rem; position:relative; z-index:2; margin-bottom:20px; transition:transform 0.3s var(--ease); }
+  .wp-step:hover .wp-step__num{ transform:scale(1.1); background:var(--wine); color:var(--parchment); }
+  .wp-step h3{ font-size:1.05rem; color:var(--navy); margin-bottom:8px; }
+  .wp-step p{ font-size:0.92rem; color:var(--ink-soft); }
+
+  /* ================= ABOUT ================= */
+  .wp-about{ padding:100px 0; background:var(--navy); color:var(--parchment); }
+  .wp-about__inner{ display:grid; grid-template-columns:1.2fr 0.8fr; gap:60px; align-items:start; }
+  .wp-about .wp-eyebrow{ color:#E8B7C4; } .wp-about .wp-eyebrow::before{ background:#E8B7C4; }
+  .wp-about h2{ font-size:clamp(1.7rem,3vw,2.3rem); margin:14px 0 20px; color:var(--parchment); }
+  .wp-about p{ color:#C7CEE0; font-size:1.02rem; max-width:56ch; }
+  .wp-about p + p{ margin-top:16px; }
+  .wp-valuer-card{ background:rgba(247,240,230,0.06); border:1px solid rgba(247,240,230,0.18); border-radius:6px; padding:34px; text-align:center; }
+  .wp-seal{ width:120px; height:120px; margin:0 auto 20px; }
+  .wp-seal circle{ fill:none; stroke:var(--red); stroke-width:1.6; }
+  .wp-seal text{ font-family:var(--font-mono); font-size:6.4px; fill:var(--red); letter-spacing:1.4px; }
+  .wp-seal .center-mark{ stroke:var(--red); stroke-width:4; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  .wp-valuer-card h3{ font-size:1.25rem; color:var(--parchment); margin-bottom:4px; }
+  .wp-valuer-card .role{ font-family:var(--font-mono); font-size:0.82rem; color:#E8B7C4; letter-spacing:0.06em; margin-bottom:14px; display:block; }
+  .wp-valuer-card__credential{ font-family:var(--font-mono); font-size:0.76rem; color:#9AA6C9; margin-top:14px; padding-top:14px; border-top:1px solid rgba(247,240,230,0.14); }
+  .wp-valuer-card p{ color:#C7CEE0; font-size:0.9rem; max-width:none; }
+
+  /* ================= TEAM ================= */
+  .wp-team{ padding:100px 0; background:var(--parchment-alt); }
+  .wp-team__grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+  .wp-team-card{ background:var(--parchment); border:1px solid var(--line); border-radius:10px; padding:32px 24px; text-align:center; transition:transform 0.3s var(--ease), box-shadow 0.3s var(--ease); }
+  .wp-team-card:hover{ transform:translateY(-4px); box-shadow:0 16px 32px rgba(28,41,81,0.1); }
+  .wp-team-card__photo{ width:104px; height:104px; margin:0 auto 18px; border-radius:50%; overflow:hidden; }
+  .wp-team-card__photo svg{ width:100%; height:100%; display:block; }
+  .wp-team-card__photo svg circle:first-child{ fill:var(--wine-soft); }
+  .wp-team-card__photo .wp-avatar-head, .wp-team-card__photo .wp-avatar-body{ fill:var(--wine); opacity:0.32; }
+  .wp-team-card__photo img{ width:100%; height:100%; object-fit:cover; }
+  .wp-team-card h3{ font-size:1.05rem; color:var(--navy); margin-bottom:2px; }
+  .wp-team-card .role{ font-family:var(--font-mono); font-size:0.78rem; color:var(--wine); letter-spacing:0.04em; display:block; margin-bottom:10px; }
+  .wp-team-card p{ font-size:0.9rem; color:var(--ink-soft); }
+  @media (max-width:780px){ .wp-team__grid{ grid-template-columns:1fr; } }
+
+  /* ================= FAQ ================= */
+  .wp-faq{ padding:100px 0; background:var(--parchment); }
+  .wp-faq__list{ max-width:760px; margin:0 auto; }
+  .wp-faq-item{ border-bottom:1px solid var(--line); }
+  .wp-faq-question{
+    width:100%; display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:22px 4px; background:none; border:none; text-align:left;
+    font-size:1rem; font-weight:600; color:var(--navy); cursor:pointer; font-family:var(--font-body);
+  }
+  .wp-faq-question:hover{ color:var(--wine); }
+  .wp-faq-question .wp-chevron{ flex-shrink:0; color:var(--ink-soft); transition:transform 0.3s var(--ease); }
+  .wp-faq-item.is-open .wp-faq-question .wp-chevron{ transform:rotate(180deg); }
+  .wp-faq-answer{ display:grid; grid-template-rows:0fr; transition:grid-template-rows 0.35s var(--ease); }
+  .wp-faq-item.is-open .wp-faq-answer{ grid-template-rows:1fr; }
+  .wp-faq-answer > div{ overflow:hidden; }
+  .wp-faq-answer p{ color:var(--ink-soft); font-size:0.95rem; padding:0 4px 22px; max-width:65ch; }
+
+  /* ================= CONTACT ================= */
+  .wp-contact{ padding:100px 0 60px; background:var(--parchment); }
+  .wp-contact__grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .wp-contact-card{ border:1px solid var(--line); border-radius:8px; padding:28px; text-align:center; transition:transform 0.3s var(--ease), box-shadow 0.3s var(--ease); }
+  .wp-contact-card:hover{ transform:translateY(-4px); box-shadow:0 18px 34px rgba(28,41,81,0.1); }
+  .wp-contact-card .icon{ width:48px; height:48px; border-radius:50%; background:var(--wine-soft); display:flex; align-items:center; justify-content:center; margin:0 auto 16px; }
+  .wp-contact-card .icon .wp-icon{ color:var(--wine); }
+  .wp-contact-card h3{ font-size:1rem; color:var(--navy); margin-bottom:8px; }
+  .wp-contact-card p{ color:var(--ink-soft); font-size:0.9rem; margin-bottom:14px; }
+
+  /* ================= FOOTER ================= */
+  .wp-footer{ background:var(--navy); border-top:1px solid rgba(247,240,230,0.14); padding:64px 0 26px; }
+  .wp-footer__grid{ display:grid; grid-template-columns:1.4fr 1fr 1fr 1.2fr; gap:40px; margin-bottom:40px; }
+  .wp-footer__brand img{ height:44px; margin-bottom:14px; background:var(--parchment); padding:10px 16px; border-radius:8px; display:inline-block; }
+  .wp-footer__brand p{ color:#9FA8C4; font-size:0.88rem; max-width:32ch; }
+  .wp-footer h4{ font-family:var(--font-mono); font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase; color:#E8B7C4; margin-bottom:16px; }
+  .wp-footer ul{ display:flex; flex-direction:column; gap:10px; }
+  .wp-footer ul li{ color:#C7CEE0; font-size:0.88rem; }
+  .wp-footer ul a{ color:#C7CEE0; font-size:0.88rem; }
+  .wp-footer ul a:hover{ color:var(--parchment); }
+  .wp-footer__bottom{ border-top:1px solid rgba(247,240,230,0.12); padding-top:22px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  .wp-footer__bottom p{ color:#8992B3; font-size:0.82rem; }
+
+  /* ================= RESPONSIVE ================= */
+  @media (max-width: 980px){
+    .wp-nav__links, .wp-header__actions .wp-btn--ghost, .wp-header__actions .wp-btn--primary{ display:none; }
+    .wp-menu-toggle{ display:block; }
+    .wp-hero__inner{ grid-template-columns:1fr; }
+    .wp-hero{ padding-top:120px; }
+    .wp-hero__figure{ order:-1; max-width:420px; margin:0 auto 10px; }
+    .wp-stats__grid{ grid-template-columns:1fr; gap:22px; }
+    .wp-valuation__grid{ grid-template-columns:1fr; }
+    .wp-services__grid{ grid-template-columns:repeat(2,1fr); }
+    .wp-choice-grid{ grid-template-columns:1fr; }
+    .wp-process__steps{ grid-template-columns:1fr; gap:34px; }
+    .wp-process__steps::before{ display:none; }
+    .wp-about__inner{ grid-template-columns:1fr; }
+    .wp-contact__grid{ grid-template-columns:1fr; }
+    .wp-footer__grid{ grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width: 560px){
+    .wp-services__grid{ grid-template-columns:1fr; }
+    .wp-footer__grid{ grid-template-columns:1fr; }
+    .wp-wizard{ padding:26px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="wp-header">
+  <div class="wp-header__inner">
+    <a href="#top" class="wp-brand">
+      <img id="wpLogoImg" src="data:image/png;base64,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" alt="Will Power Valuers and Surveyors logo">
+    </a>
+    <nav class="wp-nav">
+      <ul class="wp-nav__links">
+        <li><a href="#top">Home</a></li>
+
+        <li class="has-mega">
+          <button class="wp-nav-trigger" aria-haspopup="true">Services
+            <svg class="wp-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <div class="wp-mega">
+            <div class="wp-mega-col wp-mega-col--valuation">
+              <h4>Valuation Services</h4>
+              <ul>
+                <li><a class="wp-jump" data-target="#v-mortgage" href="#v-mortgage"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></span>Mortgage Valuation</a></li>
+                <li><a class="wp-jump" data-target="#v-insurance" href="#v-insurance"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/></svg></span>Insurance Valuation</a></li>
+                <li><a class="wp-jump" data-target="#v-rating" href="#v-rating"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span>Rating &amp; Property Tax</a></li>
+                <li><a class="wp-jump" data-target="#v-compensation" href="#v-compensation"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8h14M5 8l-3 6h6l-3-6zm14 0l-3 6h6l-3-6z"/></svg></span>Compensation Valuation</a></li>
+                <li><a class="wp-jump" data-target="#v-probate" href="#v-probate"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M14 3H6v18h12V9z"/><path d="M14 3l6 6h-6z"/></svg></span>Probate &amp; Estate</a></li>
+                <li><a class="wp-jump" data-target="#v-sale" href="#v-sale"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M3 12l4-4 3 3 5-5 6 6"/><path d="M15 6h6v6"/></svg></span>Open Market / Sale</a></li>
+              </ul>
+            </div>
+            <div class="wp-mega-col wp-mega-col--service">
+              <h4>Surveying &amp; Advisory</h4>
+              <ul>
+                <li><a class="wp-jump" data-target="#s-surveying" href="#s-surveying"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M12 3v6M12 9l6 12M12 9L6 21M4 21h16"/></svg></span>Land Surveying</a></li>
+                <li><a class="wp-jump" data-target="#s-boundary" href="#s-boundary"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><circle cx="5" cy="19" r="2"/><circle cx="19" cy="5" r="2"/><path d="M6.5 17.5l11-11" stroke-dasharray="3 3"/></svg></span>Boundary Opening</a></li>
+                <li><a class="wp-jump" data-target="#s-titling" href="#s-titling"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M6 4h9l3 3v13H6z"/><circle cx="16.5" cy="16.5" r="2.2"/></svg></span>Land Titling</a></li>
+                <li><a class="wp-jump" data-target="#s-diligence" href="#s-diligence"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20M7 10h6"/></svg></span>Due Diligence</a></li>
+                <li><a class="wp-jump" data-target="#s-planning" href="#s-planning"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span>Physical Planning</a></li>
+                <li><a class="wp-jump" data-target="#s-management" href="#s-management"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12"/><path d="M10 21v-6h4v6"/></svg></span>Property Management</a></li>
+                <li><a class="wp-jump" data-target="#s-architecture" href="#s-architecture"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M3 21L21 3M8 3H3v5M16 21h5v-5"/></svg></span>Architectural Services</a></li>
+                <li><a class="wp-jump" data-target="#s-investment" href="#s-investment"><span class="wp-mega-icon"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg></span>Investment Appraisal</a></li>
+              </ul>
+            </div>
+            <div class="wp-mega__cta">
+              <p>Not sure which service fits your situation?</p>
+              <a href="#wizard">Start a Valuation Request</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="has-dropdown">
+          <button class="wp-nav-trigger" aria-haspopup="true">About
+            <svg class="wp-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <div class="wp-dropdown">
+            <a href="#about">Who We Are</a>
+            <a href="#about">Certified Valuer</a>
+            <a href="#process">Our Process</a>
+            <a href="#team">Our Team</a>
+            <a href="#faq">FAQ</a>
+          </div>
+        </li>
+
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="wp-header__actions">
+        <button class="wp-search-toggle" id="searchToggle" aria-label="Search this site" aria-haspopup="dialog" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a class="wp-btn wp-btn--ghost" href="tel:+256778988978">Call Now</a>
+        <a class="wp-btn wp-btn--primary" href="#wizard">Request a Valuation</a>
+      </div>
+      <button class="wp-menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+
+  <div class="wp-mobile-menu" id="mobileMenu">
+    <div class="wp-mobile-item">
+      <a href="#top">Home</a>
+    </div>
+    <div class="wp-mobile-item">
+      <button class="wp-mobile-trigger" data-sub="mSub1" aria-expanded="false" aria-controls="mSub1">Services <svg class="wp-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></button>
+      <div class="wp-mobile-sub" id="mSub1">
+        <a class="wp-jump" data-target="#v-mortgage" href="#v-mortgage">Mortgage Valuation</a>
+        <a class="wp-jump" data-target="#v-insurance" href="#v-insurance">Insurance Valuation</a>
+        <a class="wp-jump" data-target="#v-rating" href="#v-rating">Rating &amp; Property Tax</a>
+        <a class="wp-jump" data-target="#v-compensation" href="#v-compensation">Compensation Valuation</a>
+        <a class="wp-jump" data-target="#v-probate" href="#v-probate">Probate &amp; Estate</a>
+        <a class="wp-jump" data-target="#v-sale" href="#v-sale">Open Market / Sale</a>
+        <a class="wp-jump" data-target="#s-surveying" href="#s-surveying">Land Surveying</a>
+        <a class="wp-jump" data-target="#s-boundary" href="#s-boundary">Boundary Opening</a>
+        <a class="wp-jump" data-target="#s-titling" href="#s-titling">Land Titling</a>
+        <a class="wp-jump" data-target="#s-diligence" href="#s-diligence">Due Diligence</a>
+        <a class="wp-jump" data-target="#s-planning" href="#s-planning">Physical Planning</a>
+        <a class="wp-jump" data-target="#s-management" href="#s-management">Property Management</a>
+        <a class="wp-jump" data-target="#s-architecture" href="#s-architecture">Architectural Services</a>
+        <a class="wp-jump" data-target="#s-investment" href="#s-investment">Investment Appraisal</a>
+      </div>
+    </div>
+    <div class="wp-mobile-item">
+      <button class="wp-mobile-trigger" data-sub="mSub2" aria-expanded="false" aria-controls="mSub2">About <svg class="wp-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg></button>
+      <div class="wp-mobile-sub" id="mSub2">
+        <a href="#about">Who We Are</a>
+        <a href="#about">Certified Valuer</a>
+        <a href="#process">Our Process</a>
+        <a href="#team">Our Team</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="wp-mobile-item"><a href="#contact">Contact</a></div>
+    <div class="wp-mobile-cta">
+      <a class="wp-btn wp-btn--ghost" style="flex:1; justify-content:center;" href="tel:+256778988978">Call</a>
+      <a class="wp-btn wp-btn--primary" style="flex:1; justify-content:center;" href="#wizard">Get a Valuation</a>
+    </div>
+  </div>
+</header>
+
+<div class="wp-search-overlay" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Search this site" hidden>
+  <div class="wp-search-panel">
+    <div class="wp-search-panel__row">
+      <svg viewBox="0 0 24 24" class="wp-search-panel__icon"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="searchInput" placeholder="Search services, FAQs, team..." autocomplete="off">
+      <button id="searchClose" aria-label="Close search">&#215;</button>
+    </div>
+    <ul class="wp-search-results" id="searchResults"></ul>
+    <p class="wp-search-empty" id="searchEmpty" hidden>No results — try "mortgage", "surveying", or "FAQ".</p>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="wp-hero">
+    <div class="wp-container wp-hero__inner">
+      <div class="wp-hero__copy">
+        <p class="wp-eyebrow">Kasubi, Kampala — Certified Property Valuers</p>
+        <h1>A certified <em>valuation</em>,<br>backed by a real survey.</h1>
+        <p class="wp-tagline">Accurate Valuations. Trusted Advice. Informed Decisions.</p>
+        <p class="wp-lead">Will Power Valuers and Surveyors is a Kampala practice built around one core service: independent, certified property valuation — supported by land surveying, titling, and advisory work that stands behind every figure we give you.</p>
+        <div class="wp-hero__ctas">
+          <a class="wp-btn wp-btn--primary" href="#wizard">Start a Valuation Request</a>
+          <a class="wp-btn wp-btn--whatsapp" href="https://wa.me/256778988978?text=Hello%20Will%20Power%20Valuers%20and%20Surveyors%2C%20I%20would%20like%20to%20enquire%20about%20a%20property%20valuation." target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+<div class="wp-hero__figure wp-float">
+        <svg class="wp-city" viewBox="0 0 480 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated illustration of a city skyline with buildings rising into view and location markers appearing, representing certified valuations across Kampala" id="heroSvg">
+          <g class="city-grid">
+            <line class="grid-line" x1="0" y1="60" x2="480" y2="60"/><line class="grid-line" x1="0" y1="140" x2="480" y2="140"/>
+            <line class="grid-line" x1="0" y1="220" x2="480" y2="220"/><line class="grid-line" x1="0" y1="300" x2="480" y2="300"/>
+            <line class="grid-line" x1="60" y1="0" x2="60" y2="400"/><line class="grid-line" x1="140" y1="0" x2="140" y2="400"/>
+            <line class="grid-line" x1="220" y1="0" x2="220" y2="400"/><line class="grid-line" x1="300" y1="0" x2="300" y2="400"/>
+            <line class="grid-line" x1="380" y1="0" x2="380" y2="400"/>
+          </g>
+          <line class="city-ground" x1="15" y1="340" x2="465" y2="340"/>
+
+          <g id="citySkyline">
+            <g class="bld3d anim-rise" style="animation-delay:0.0s"><title>Residential property valuation</title><polygon class="bld3d-side" points="72,230 81,223 81,333 72,340"/><polygon class="bld3d-top" points="30,230 39,223 81,223 72,230"/><rect class="bld3d-front" x="30" y="230" width="42" height="110"/><rect class="bld3d-window" x="37.0" y="244.0" width="10" height="12"/><rect class="bld3d-window" x="55.0" y="244.0" width="10" height="12"/><rect class="bld3d-window" x="37.0" y="268.0" width="10" height="12"/><rect class="bld3d-window" x="55.0" y="268.0" width="10" height="12"/><rect class="bld3d-window" x="37.0" y="292.0" width="10" height="12"/><rect class="bld3d-window" x="55.0" y="292.0" width="10" height="12"/><rect class="bld3d-window" x="37.0" y="316.0" width="10" height="12"/><rect class="bld3d-window" x="55.0" y="316.0" width="10" height="12"/></g>
+            <g class="bld3d anim-rise" style="animation-delay:0.08s"><title>Mixed-use development valuation</title><polygon class="bld3d-side" points="126,170 135,163 135,333 126,340"/><polygon class="bld3d-top" points="80,170 89,163 135,163 126,170"/><rect class="bld3d-front" x="80" y="170" width="46" height="170"/><rect class="bld3d-window" x="87.0" y="184.0" width="10" height="12"/><rect class="bld3d-window" x="109.0" y="184.0" width="10" height="12"/><rect class="bld3d-window" x="87.0" y="208.0" width="10" height="12"/><rect class="bld3d-window" x="109.0" y="208.0" width="10" height="12"/><rect class="bld3d-window" x="87.0" y="232.0" width="10" height="12"/><rect class="bld3d-window" x="109.0" y="232.0" width="10" height="12"/><rect class="bld3d-window" x="87.0" y="256.0" width="10" height="12"/><rect class="bld3d-window" x="109.0" y="256.0" width="10" height="12"/><rect class="bld3d-window" x="87.0" y="280.0" width="10" height="12"/><rect class="bld3d-window" x="109.0" y="280.0" width="10" height="12"/><rect class="bld3d-window" x="87.0" y="304.0" width="10" height="12"/><rect class="bld3d-window" x="109.0" y="304.0" width="10" height="12"/></g>
+            <g class="bld3d anim-rise" style="animation-delay:0.16s"><title>Commercial property valuation</title><polygon class="bld3d-side" points="192,100 201,93 201,333 192,340"/><polygon class="bld3d-top" points="134,100 143,93 201,93 192,100"/><rect class="bld3d-front" x="134" y="100" width="58" height="240"/><rect class="bld3d-window" x="141.0" y="114.0" width="10" height="12"/><rect class="bld3d-window" x="175.0" y="114.0" width="10" height="12"/><rect class="bld3d-window" x="141.0" y="138.0" width="10" height="12"/><rect class="bld3d-window" x="175.0" y="138.0" width="10" height="12"/><rect class="bld3d-window" x="141.0" y="162.0" width="10" height="12"/><rect class="bld3d-window" x="175.0" y="162.0" width="10" height="12"/><rect class="bld3d-window" x="141.0" y="186.0" width="10" height="12"/><rect class="bld3d-window" x="175.0" y="186.0" width="10" height="12"/><rect class="bld3d-window" x="141.0" y="210.0" width="10" height="12"/><rect class="bld3d-window" x="175.0" y="210.0" width="10" height="12"/><rect class="bld3d-window" x="141.0" y="234.0" width="10" height="12"/><rect class="bld3d-window" x="175.0" y="234.0" width="10" height="12"/><rect class="bld3d-window" x="141.0" y="258.0" width="10" height="12"/><rect class="bld3d-window" x="175.0" y="258.0" width="10" height="12"/><rect class="bld3d-window" x="141.0" y="282.0" width="10" height="12"/><rect class="bld3d-window" x="175.0" y="282.0" width="10" height="12"/><rect class="bld3d-window" x="141.0" y="306.0" width="10" height="12"/><rect class="bld3d-window" x="175.0" y="306.0" width="10" height="12"/></g>
+            <g class="bld3d anim-rise" style="animation-delay:0.24s"><title>Retail property valuation</title><polygon class="bld3d-side" points="244,190 253,183 253,333 244,340"/><polygon class="bld3d-top" points="200,190 209,183 253,183 244,190"/><rect class="bld3d-front" x="200" y="190" width="44" height="150"/><rect class="bld3d-window" x="207.0" y="204.0" width="10" height="12"/><rect class="bld3d-window" x="227.0" y="204.0" width="10" height="12"/><rect class="bld3d-window" x="207.0" y="228.0" width="10" height="12"/><rect class="bld3d-window" x="227.0" y="228.0" width="10" height="12"/><rect class="bld3d-window" x="207.0" y="252.0" width="10" height="12"/><rect class="bld3d-window" x="227.0" y="252.0" width="10" height="12"/><rect class="bld3d-window" x="207.0" y="276.0" width="10" height="12"/><rect class="bld3d-window" x="227.0" y="276.0" width="10" height="12"/><rect class="bld3d-window" x="207.0" y="300.0" width="10" height="12"/><rect class="bld3d-window" x="227.0" y="300.0" width="10" height="12"/></g>
+            <g class="bld3d anim-rise" style="animation-delay:0.32s"><title>Office property valuation</title><polygon class="bld3d-side" points="302,140 311,133 311,333 302,340"/><polygon class="bld3d-top" points="252,140 261,133 311,133 302,140"/><rect class="bld3d-front" x="252" y="140" width="50" height="200"/><rect class="bld3d-window" x="259.0" y="154.0" width="10" height="12"/><rect class="bld3d-window" x="285.0" y="154.0" width="10" height="12"/><rect class="bld3d-window" x="259.0" y="178.0" width="10" height="12"/><rect class="bld3d-window" x="285.0" y="178.0" width="10" height="12"/><rect class="bld3d-window" x="259.0" y="202.0" width="10" height="12"/><rect class="bld3d-window" x="285.0" y="202.0" width="10" height="12"/><rect class="bld3d-window" x="259.0" y="226.0" width="10" height="12"/><rect class="bld3d-window" x="285.0" y="226.0" width="10" height="12"/><rect class="bld3d-window" x="259.0" y="250.0" width="10" height="12"/><rect class="bld3d-window" x="285.0" y="250.0" width="10" height="12"/><rect class="bld3d-window" x="259.0" y="274.0" width="10" height="12"/><rect class="bld3d-window" x="285.0" y="274.0" width="10" height="12"/><rect class="bld3d-window" x="259.0" y="298.0" width="10" height="12"/><rect class="bld3d-window" x="285.0" y="298.0" width="10" height="12"/></g>
+            <g class="bld3d anim-rise" style="animation-delay:0.4s"><title>Industrial property valuation</title><polygon class="bld3d-side" points="356,205 365,198 365,333 356,340"/><polygon class="bld3d-top" points="310,205 319,198 365,198 356,205"/><rect class="bld3d-front" x="310" y="205" width="46" height="135"/><rect class="bld3d-window" x="317.0" y="219.0" width="10" height="12"/><rect class="bld3d-window" x="339.0" y="219.0" width="10" height="12"/><rect class="bld3d-window" x="317.0" y="243.0" width="10" height="12"/><rect class="bld3d-window" x="339.0" y="243.0" width="10" height="12"/><rect class="bld3d-window" x="317.0" y="267.0" width="10" height="12"/><rect class="bld3d-window" x="339.0" y="267.0" width="10" height="12"/><rect class="bld3d-window" x="317.0" y="291.0" width="10" height="12"/><rect class="bld3d-window" x="339.0" y="291.0" width="10" height="12"/><rect class="bld3d-window" x="317.0" y="315.0" width="10" height="12"/><rect class="bld3d-window" x="339.0" y="315.0" width="10" height="12"/></g>
+            <g class="bld3d anim-rise" style="animation-delay:0.48s"><title>Institutional property valuation</title><polygon class="bld3d-side" points="404,250 413,243 413,333 404,340"/><polygon class="bld3d-top" points="364,250 373,243 413,243 404,250"/><rect class="bld3d-front" x="364" y="250" width="40" height="90"/><rect class="bld3d-window" x="371.0" y="264.0" width="10" height="12"/><rect class="bld3d-window" x="387.0" y="264.0" width="10" height="12"/><rect class="bld3d-window" x="371.0" y="288.0" width="10" height="12"/><rect class="bld3d-window" x="387.0" y="288.0" width="10" height="12"/><rect class="bld3d-window" x="371.0" y="312.0" width="10" height="12"/><rect class="bld3d-window" x="387.0" y="312.0" width="10" height="12"/></g>
+            <g class="bld3d anim-rise" style="animation-delay:0.56s"><title>Residential property valuation</title><polygon class="bld3d-side" points="448,270 457,263 457,333 448,340"/><polygon class="bld3d-top" points="412,270 421,263 457,263 448,270"/><rect class="bld3d-front" x="412" y="270" width="36" height="70"/><rect class="bld3d-window" x="419.0" y="284.0" width="10" height="12"/><rect class="bld3d-window" x="431.0" y="284.0" width="10" height="12"/><rect class="bld3d-window" x="419.0" y="308.0" width="10" height="12"/><rect class="bld3d-window" x="431.0" y="308.0" width="10" height="12"/></g>
+          </g>
+
+          <g id="cityMarkers">
+            <g class="city-marker anim-marker" style="animation-delay:0.95s" transform="translate(55,185)" tabindex="0"><title>Residential valuations across Kasubi and greater Kampala</title><circle class="marker-pulse" cy="-11" r="3.5"/><path class="marker-pin" d="M 0,9 C -4.5,9 -8,6 -8,1.5 C -8,-4 0,-11 0,-11 C 0,-11 8,-4 8,1.5 C 8,6 4.5,9 0,9 Z"/><circle class="marker-pin-dot" cy="-3" r="2.6"/></g>
+            <g class="city-marker city-marker--badge anim-marker" style="animation-delay:1.05s" transform="translate(172,72)" tabindex="0"><title>Certified valuation — every report backed by a real survey</title><circle class="marker-pulse" r="4"/><circle class="marker-badge-ring" r="11"/><circle class="marker-badge-fill" r="9"/><path class="marker-badge-check" d="M -4,0 L -1,3.5 L 5,-4"/><line class="marker-stem" x1="0" y1="9" x2="0" y2="10"/></g>
+            <g class="city-marker anim-marker" style="animation-delay:1.15s" transform="translate(281,100)" tabindex="0"><title>Commercial valuations for banks, developers and institutions</title><circle class="marker-pulse" cy="-11" r="3.5"/><path class="marker-pin" d="M 0,9 C -4.5,9 -8,6 -8,1.5 C -8,-4 0,-11 0,-11 C 0,-11 8,-4 8,1.5 C 8,6 4.5,9 0,9 Z"/><circle class="marker-pin-dot" cy="-3" r="2.6"/></g>
+          </g>
+        </svg>
+        <p class="wp-hero-caption" id="heroCaption">Certified valuations across Kampala's commercial, residential, and institutional skyline.</p>
+      </div>
+    </div>
+    <div class="wp-ticker">
+      <div class="wp-ticker__track">
+        <span>MORTGAGE VALUATION</span><span>INSURANCE VALUATION</span><span>RATING &amp; PROPERTY TAX</span><span>COMPENSATION VALUATION</span><span>PROBATE &amp; ESTATE</span><span>OPEN MARKET / SALE</span><span>LAND SURVEYING</span><span>BOUNDARY OPENING</span><span>LAND TITLING</span><span>DUE DILIGENCE</span>
+        <span aria-hidden="true">MORTGAGE VALUATION</span><span aria-hidden="true">INSURANCE VALUATION</span><span aria-hidden="true">RATING &amp; PROPERTY TAX</span><span aria-hidden="true">COMPENSATION VALUATION</span><span aria-hidden="true">PROBATE &amp; ESTATE</span><span aria-hidden="true">OPEN MARKET / SALE</span><span aria-hidden="true">LAND SURVEYING</span><span aria-hidden="true">BOUNDARY OPENING</span><span aria-hidden="true">LAND TITLING</span><span aria-hidden="true">DUE DILIGENCE</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="wp-stats">
+    <div class="wp-container wp-stats__grid">
+      <div class="wp-stat reveal">
+        <span class="num" data-count="6">0</span>
+        <span class="label">Valuation Types Covered</span>
+      </div>
+      <div class="wp-stat reveal">
+        <span class="num" data-count="4">0</span>
+        <span class="label">Step Certified Process</span>
+      </div>
+      <div class="wp-stat reveal">
+        <span class="num">1</span>
+        <span class="label">Certified Valuer On Every Report</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUATION SPOTLIGHT -->
+  <section class="wp-valuation" id="valuation">
+    <div class="wp-container">
+      <div class="wp-section-head reveal">
+        <p class="wp-eyebrow">Our Core Service</p>
+        <h2>Property valuation, for every purpose</h2>
+        <p>Valuation is the foundation of the practice. Whichever of these applies to you, every report is prepared and signed off by our certified valuer before it goes out.</p>
+      </div>
+      <div class="wp-valuation__grid reveal">
+        <div class="wp-valuation-card" id="v-mortgage">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><path class="badge-fg" d="M16,32 L32,18 L48,32"/><path class="badge-fg" d="M20,30 V48 H44 V30"/><rect class="badge-fg" x="28" y="38" width="8" height="10"/><circle class="badge-accent" cx="45" cy="43" r="6"/></svg></div>
+          <h3>Mortgage Valuation</h3>
+          <p>Independent market-value assessments that banks and lenders rely on to secure a mortgage or loan against property.</p>
+        </div>
+        <div class="wp-valuation-card" id="v-insurance">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><path class="badge-fg" d="M32,15 L45,20 V32 C45,41 39,46.5 32,49 C25,46.5 19,41 19,32 V20 Z"/><path class="badge-fg" d="M26,33 L32,27 L38,33 M27,33 V40 H37 V33"/></svg></div>
+          <h3>Insurance Valuation</h3>
+          <p>Reinstatement and insurable-value assessments so a building is neither under- nor over-insured.</p>
+        </div>
+        <div class="wp-valuation-card" id="v-rating">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><path class="badge-fg" d="M20,18 H38 L44,24 V50 H20 Z"/><path class="badge-fg" d="M38,18 V24 H44"/><line class="badge-fg" x1="24" y1="32" x2="36" y2="32"/><line class="badge-fg" x1="24" y1="38" x2="36" y2="38"/><circle class="badge-accent" cx="44" cy="44" r="6"/></svg></div>
+          <h3>Rating &amp; Property Tax</h3>
+          <p>Valuations prepared for local government rating rolls and property tax assessment purposes.</p>
+        </div>
+        <div class="wp-valuation-card" id="v-compensation">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><line class="badge-fg" x1="32" y1="14" x2="32" y2="46"/><line class="badge-fg" x1="17" y1="22" x2="47" y2="22"/><path class="badge-fg" d="M17,22 L12,32 A6,5 0 0,0 22,32 Z"/><path class="badge-fg" d="M47,22 L42,32 A6,5 0 0,0 52,32 Z"/><line class="badge-fg" x1="24" y1="46" x2="40" y2="46"/><circle class="badge-accent" cx="47" cy="27" r="3.5"/></svg></div>
+          <h3>Compensation Valuation</h3>
+          <p>Fair-value assessments for compulsory land acquisition, resettlement, and compensation claims.</p>
+        </div>
+        <div class="wp-valuation-card" id="v-probate">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><path class="badge-fg" d="M20,16 H36 L44,24 V50 H20 Z"/><path class="badge-fg" d="M36,16 V24 H44"/><line class="badge-fg" x1="25" y1="32" x2="37" y2="32"/><line class="badge-fg" x1="25" y1="38" x2="37" y2="38"/><circle class="badge-accent" cx="38" cy="45" r="6"/></svg></div>
+          <h3>Probate &amp; Estate</h3>
+          <p>Valuations prepared for succession planning, estate distribution, and probate proceedings.</p>
+        </div>
+        <div class="wp-valuation-card" id="v-sale">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><path class="badge-fg" d="M16,34 L26,24 L36,34"/><path class="badge-fg" d="M19,32 V45 H33 V32"/><path class="badge-fg" d="M38,17 L48,17 L48,27 L42,33 L34,25 Z"/><circle class="badge-accent" cx="43" cy="22" r="2"/></svg></div>
+          <h3>Open Market / Sale</h3>
+          <p>Realistic sale-value opinions to support buyers, sellers, and investment decisions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OTHER SERVICES -->
+  <section class="wp-services" id="services">
+    <div class="wp-container">
+      <div class="wp-section-head reveal">
+        <p class="wp-eyebrow">Supporting Services</p>
+        <h2>Surveying and advisory, alongside valuation</h2>
+        <p>These services support and strengthen every valuation the practice issues — from confirming a boundary to managing the property afterwards.</p>
+      </div>
+      <div class="wp-services__grid reveal">
+        <div class="wp-service" id="s-investment">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><line class="badge-fg" x1="16" y1="48" x2="48" y2="48"/><rect class="badge-fg" x="20" y="36" width="6" height="12"/><rect class="badge-fg" x="30" y="28" width="6" height="20"/><rect class="badge-fg" x="40" y="18" width="6" height="30"/><path class="badge-accent-line" d="M18,34 L27,25 L33,29 L46,15"/><path class="badge-accent-line" d="M39,15 H46 V22"/></svg></div>
+          <h3>Investment Appraisal</h3>
+          <p>Feasibility and return analysis for property investments and developments.</p>
+        </div>
+        <div class="wp-service" id="s-surveying">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><path class="badge-fg" d="M32,20 L20,47 M32,20 L32,47 M32,20 L44,47"/><circle class="badge-fg" cx="32" cy="17" r="4"/><line class="badge-fg" x1="26" y1="17" x2="38" y2="17"/><circle class="badge-accent" cx="46" cy="15" r="2.5"/></svg></div>
+          <h3>Land Surveying</h3>
+          <p>Topographical, cadastral, and engineering surveys using modern instruments.</p>
+        </div>
+        <div class="wp-service" id="s-boundary">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><circle class="badge-fg" cx="18" cy="46" r="5"/><circle class="badge-accent" cx="18" cy="46" r="2"/><circle class="badge-fg" cx="46" cy="18" r="5"/><circle class="badge-accent" cx="46" cy="18" r="2"/><line class="badge-fg" x1="22" y1="43" x2="42" y2="21" stroke-dasharray="3 3"/></svg></div>
+          <h3>Boundary Opening</h3>
+          <p>Re-establishing plot boundaries on the ground from title and survey records.</p>
+        </div>
+        <div class="wp-service" id="s-titling">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><path class="badge-fg" d="M20,16 H38 L44,22 V50 H20 Z"/><path class="badge-fg" d="M38,16 V22 H44"/><line class="badge-fg" x1="24" y1="30" x2="34" y2="30"/><line class="badge-fg" x1="24" y1="36" x2="34" y2="36"/><circle class="badge-accent" cx="36" cy="45" r="6"/><path d="M33,45 L35.2,47.2 L39.5,42" stroke="var(--parchment)" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Land Titling</h3>
+          <p>Support through subdivision, transfer, and titling procedures at the Ministry of Lands.</p>
+        </div>
+        <div class="wp-service" id="s-diligence">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><rect class="badge-fg" x="16" y="17" width="20" height="26" rx="1"/><line class="badge-fg" x1="20" y1="23" x2="32" y2="23"/><line class="badge-fg" x1="20" y1="29" x2="32" y2="29"/><line class="badge-fg" x1="20" y1="35" x2="28" y2="35"/><circle class="badge-fg" cx="40" cy="38" r="7"/><line class="badge-fg" x1="45" y1="43" x2="50" y2="48"/><path class="badge-accent-line" d="M20.5,23 L22,25 L26,20"/></svg></div>
+          <h3>Due Diligence</h3>
+          <p>Verifying ownership, encumbrances, and planning status before a purchase or loan.</p>
+        </div>
+        <div class="wp-service" id="s-planning">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><rect class="badge-fg" x="16" y="16" width="32" height="32" fill="none"/><line class="badge-fg" x1="16" y1="27" x2="48" y2="27" opacity="0.45"/><line class="badge-fg" x1="16" y1="38" x2="48" y2="38" opacity="0.45"/><line class="badge-fg" x1="27" y1="16" x2="27" y2="48" opacity="0.45"/><line class="badge-fg" x1="38" y1="16" x2="38" y2="48" opacity="0.45"/><rect x="29" y="28" width="10" height="9" fill="var(--navy)" stroke="none"/><path class="badge-accent-line" d="M44,14 L44,21 M41,17 L44,14 L47,17"/></svg></div>
+          <h3>Physical Planning</h3>
+          <p>Site layout and land-use advice aligned with local planning authority requirements.</p>
+        </div>
+        <div class="wp-service" id="s-management">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><path class="badge-fg" d="M18,48 V26 L32,17 L46,26 V48 Z"/><line class="badge-fg" x1="26" y1="48" x2="26" y2="36"/><line class="badge-fg" x1="26" y1="36" x2="34" y2="36"/><line class="badge-fg" x1="34" y1="36" x2="34" y2="48"/><circle class="badge-accent-line" cx="42" cy="41" r="3"/><line class="badge-accent-line" x1="45" y1="41" x2="50" y2="41"/><line class="badge-accent-line" x1="48" y1="41" x2="48" y2="44"/></svg></div>
+          <h3>Property Management</h3>
+          <p>Tenant relations, rent collection, and maintenance oversight on the owner's behalf.</p>
+        </div>
+        <div class="wp-service" id="s-architecture">
+          <div class="wp-service-image"><svg viewBox="0 0 64 64"><circle class="badge-bg" cx="32" cy="32" r="30"/><path class="badge-fg" d="M32,17 L20,46 M32,17 L44,46 M24,39 H40"/><circle cx="32" cy="16" r="2.5" fill="var(--navy)" stroke="none"/><circle class="badge-accent" cx="20" cy="47" r="2"/><circle class="badge-accent" cx="44" cy="47" r="2"/></svg></div>
+          <h3>Architectural Services</h3>
+          <p>Design and drawings for residential and commercial developments, concept to approval.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WIZARD -->
+  <section class="wp-wizard-section" id="wizard">
+    <div class="wp-container">
+      <div class="wp-section-head center reveal">
+        <p class="wp-eyebrow">Start Your Request</p>
+        <h2>Tell us what you need valued</h2>
+        <p>Answer a few quick questions and we'll have your request — with everything a valuer needs to get started — ready to send straight to our office.</p>
+      </div>
+
+      <div class="wp-wizard reveal">
+        <div class="wp-wizard__progress">
+          <span class="wp-wizard__step-label" id="stepLabel" role="status" aria-live="polite">Step 1 of 5</span>
+          <div class="wp-wizard__bar"><div class="wp-wizard__bar-fill" id="barFill"></div></div>
+        </div>
+
+        <div class="wp-wizard__viewport">
+          <div class="wp-wizard__track" id="wizardTrack">
+
+            <!-- Step 1 -->
+            <div class="wp-wizard__panel">
+              <h3>What are you valuing?</h3>
+              <p class="hint">Choose the type of property.</p>
+              <div class="wp-choice-grid" data-group="propertyType">
+                <button class="wp-choice" data-value="Residential"><svg class="wp-icon" viewBox="0 0 24 24"><path d="M4 21V9l8-5 8 5v12"/><path d="M9 21v-7h6v7"/></svg>Residential</button>
+                <button class="wp-choice" data-value="Commercial"><svg class="wp-icon" viewBox="0 0 24 24"><path d="M4 21V6l4-3 4 3v15M12 21V10l4-2 4 2v11"/></svg>Commercial</button>
+                <button class="wp-choice" data-value="Vacant Land"><svg class="wp-icon" viewBox="0 0 24 24"><path d="M3 20h18M5 20l3-9 4 5 3-7 4 11"/></svg>Vacant Land</button>
+                <button class="wp-choice" data-value="Industrial / Mixed-use"><svg class="wp-icon" viewBox="0 0 24 24"><path d="M3 21V10l5 3V8l5 3V6l5 3v12z"/></svg>Industrial / Mixed-use</button>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="wp-wizard__panel">
+              <h3>What's the valuation for?</h3>
+              <p class="hint">This helps us assign the right approach.</p>
+              <div class="wp-choice-grid" data-group="purpose">
+                <button class="wp-choice" data-value="Mortgage / Bank Loan">Mortgage / Bank Loan</button>
+                <button class="wp-choice" data-value="Insurance">Insurance</button>
+                <button class="wp-choice" data-value="Rating / Property Tax">Rating / Property Tax</button>
+                <button class="wp-choice" data-value="Sale or Purchase">Sale or Purchase</button>
+                <button class="wp-choice" data-value="Legal / Compensation">Legal / Compensation</button>
+                <button class="wp-choice" data-value="Estate / Probate">Estate / Probate</button>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="wp-wizard__panel">
+              <h3>Property details</h3>
+              <p class="hint">Tell us roughly where it is and its size.</p>
+              <div class="wp-wizard__field">
+                <label for="wLocation">Location / area</label>
+                <input type="text" id="wLocation" placeholder="e.g. Kasubi, Kampala">
+              </div>
+              <div class="wp-wizard__field">
+                <label for="wSize">Approximate size</label>
+                <input type="text" id="wSize" placeholder="e.g. 50x100 ft, or 0.25 acres">
+              </div>
+              <div class="wp-wizard__field">
+                <label for="wNotes">Anything else we should know?</label>
+                <textarea id="wNotes" placeholder="Optional — any detail that helps us prepare."></textarea>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="wp-wizard__panel">
+              <h3>Your contact details</h3>
+              <p class="hint">So our certified valuer can reach you.</p>
+              <div class="wp-wizard__field">
+                <label for="wName">Full name</label>
+                <input type="text" id="wName" placeholder="Your name">
+              </div>
+              <div class="wp-wizard__field">
+                <label for="wPhone">Phone number</label>
+                <input type="tel" id="wPhone" placeholder="e.g. 0778 988 978">
+              </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="wp-wizard__panel">
+              <h3>Review your request</h3>
+              <p class="hint">Check the details, then send it straight to our office on WhatsApp.</p>
+              <div class="wp-summary" id="summaryBox"></div>
+              <p class="wp-wizard__consent">By tapping "Send via WhatsApp" you agree to share these details with Will Power Valuers and Surveyors over WhatsApp so we can respond to your enquiry. We do not use your details for any other purpose.</p>
+            </div>
+
+          </div>
+        </div>
+
+        <p class="wp-wizard__error" id="wizardError" role="alert" aria-live="assertive"></p>
+
+        <div class="wp-wizard__nav">
+          <button class="wp-btn wp-btn--outline-light" id="backBtn">Back</button>
+          <button class="wp-btn wp-btn--primary" id="nextBtn">Next</button>
+          <a class="wp-btn wp-btn--whatsapp" id="sendBtn" style="display:none;" href="#" target="_blank" rel="noopener">Send via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="wp-process" id="process">
+    <div class="wp-container">
+      <div class="wp-section-head reveal">
+        <p class="wp-eyebrow">How It Works</p>
+        <h2>From enquiry to certified report</h2>
+        <p>The same four stages apply whether the job is a mortgage valuation, a boundary opening, or a full due-diligence check.</p>
+      </div>
+      <div class="wp-process__steps reveal">
+        <div class="wp-step"><div class="wp-step__num">1</div><h3>Enquiry</h3><p>You reach us by call, WhatsApp, or the request form with the property details and purpose.</p></div>
+        <div class="wp-step"><div class="wp-step__num">2</div><h3>Site Inspection</h3><p>A certified valuer or surveyor visits the property to inspect, measure, and record it.</p></div>
+        <div class="wp-step"><div class="wp-step__num">3</div><h3>Analysis</h3><p>Market evidence, survey data, and relevant regulations are analysed to determine value.</p></div>
+        <div class="wp-step"><div class="wp-step__num">4</div><h3>Report &amp; Certification</h3><p>A signed, certified report is issued — accepted by banks, courts, and statutory bodies.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="wp-about" id="about">
+    <div class="wp-container wp-about__inner">
+      <div class="reveal">
+        <p class="wp-eyebrow">About The Practice</p>
+        <h2>Built on measurement, not guesswork</h2>
+        <p>Will Power Valuers and Surveyors is a Kampala-based practice with property valuation as its core service, supported by land surveying, titling, and property advisory work. Operating from Ashi City Mall in Kasubi, the practice serves banks, developers, institutions, and individual property owners who need dependable figures and defensible paperwork.</p>
+        <p>Every valuation report produced by the practice is reviewed and certified before it leaves the office, so clients, lenders, and statutory bodies can rely on it with confidence.</p>
+      </div>
+      <div class="wp-valuer-card reveal">
+        <svg class="wp-seal" viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="42"/>
+          <path id="sealArcTop" d="M 18,60 A 42 42 0 0 1 102,60" fill="none"/>
+          <path id="sealArcBottom" d="M 18,60 A 42 42 0 0 0 102,60" fill="none"/>
+          <text><textPath href="#sealArcTop" startOffset="50%" text-anchor="middle">CERTIFIED VALUER</textPath></text>
+          <text><textPath href="#sealArcBottom" startOffset="50%" text-anchor="middle">WILL POWER · KASUBI</textPath></text>
+          <path class="center-mark" d="M 48,60 L 56,70 L 76,44"/>
+        </svg>
+        <h3>Tumusiime Rodgers</h3>
+        <span class="role">Certified Valuer</span>
+        <p>Reviews and signs every valuation report issued by the practice, in accordance with recognised property valuation standards.</p>
+        <p class="wp-valuer-card__credential">SRB Practising Certificate No. 440 · Full Member, Institution of Surveyors of Uganda</p>
+        <!-- Registration No. 440 confirmed by client on 5 Jul 2026; verify against
+             the current SRB register before each print/republish cycle, since
+             practising certificates are renewed periodically. -->
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="wp-team" id="team">
+    <div class="wp-container">
+      <div class="wp-section-head center reveal">
+        <p class="wp-eyebrow">Our People</p>
+        <h2>The people behind every report</h2>
+        <p>Every valuation is carried out by name, not by a faceless office — meet the practice.</p>
+      </div>
+      <div class="wp-team__grid reveal">
+        <div class="wp-team-card">
+          <div class="wp-team-card__photo">
+            <!-- TODO: replace this placeholder with a real photo, e.g.:
+                 <img src="tumusiime.jpg" alt="Tumusiime Rodgers"> -->
+            <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50"/><circle class="wp-avatar-head" cx="50" cy="40" r="18"/><path class="wp-avatar-body" d="M18,90 C18,66 32,55 50,55 C68,55 82,66 82,90 Z"/></svg>
+          </div>
+          <h3>Tumusiime Rodgers</h3>
+          <span class="role">Certified Valuer</span>
+          <p>Reviews and signs every valuation report issued by the practice.</p>
+        </div>
+        <div class="wp-team-card">
+          <div class="wp-team-card__photo">
+            <!-- TODO: replace this placeholder with a real photo -->
+            <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50"/><circle class="wp-avatar-head" cx="50" cy="40" r="18"/><path class="wp-avatar-body" d="M18,90 C18,66 32,55 50,55 C68,55 82,66 82,90 Z"/></svg>
+          </div>
+          <h3>Team Member Name</h3>
+          <span class="role">Role / Title</span>
+          <p>Short line on what they do at the practice.</p>
+        </div>
+        <div class="wp-team-card">
+          <div class="wp-team-card__photo">
+            <!-- TODO: replace this placeholder with a real photo -->
+            <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50"/><circle class="wp-avatar-head" cx="50" cy="40" r="18"/><path class="wp-avatar-body" d="M18,90 C18,66 32,55 50,55 C68,55 82,66 82,90 Z"/></svg>
+          </div>
+          <h3>Team Member Name</h3>
+          <span class="role">Role / Title</span>
+          <p>Short line on what they do at the practice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="wp-faq" id="faq">
+    <div class="wp-container">
+      <div class="wp-section-head center reveal">
+        <p class="wp-eyebrow">Frequently Asked Questions</p>
+        <h2>Questions clients often ask</h2>
+        <p>If you don't see your question here, reach out and we'll answer it directly.</p>
+      </div>
+      <div class="wp-faq__list reveal">
+        <div class="wp-faq-item">
+          <button class="wp-faq-question" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+            <span>What is a certified property valuation, and why do I need one?</span>
+            <svg class="wp-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <div class="wp-faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
+            <div><p>A certified valuation is an independent, signed assessment of a property's value, prepared and reviewed by a registered valuer. Banks, courts, and statutory bodies require it precisely because it is independent and defensible — a figure someone else stands behind, not an estimate you produced yourself.</p></div>
+          </div>
+        </div>
+        <div class="wp-faq-item">
+          <button class="wp-faq-question" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+            <span>How long does a valuation take?</span>
+            <svg class="wp-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <div class="wp-faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2">
+            <div><p>It depends on the property and purpose, but every job follows the same four stages: enquiry, site inspection, analysis, and report and certification. Get in touch with your property details and we'll confirm a schedule for your specific case.</p></div>
+          </div>
+        </div>
+        <div class="wp-faq-item">
+          <button class="wp-faq-question" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+            <span>Which areas do you cover?</span>
+            <svg class="wp-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <div class="wp-faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
+            <div><p>We are based in Kasubi and serve Kampala and the surrounding areas. If your property is further out, contact us and we'll confirm whether we can take it on.</p></div>
+          </div>
+        </div>
+        <div class="wp-faq-item">
+          <button class="wp-faq-question" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+            <span>What documents do I need to provide?</span>
+            <svg class="wp-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <div class="wp-faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4">
+            <div><p>This varies by purpose, but typically includes proof of ownership or tenancy (title, agreement, or letter of administration for estates), any existing survey or site plan, and identification. We'll confirm exactly what's needed for your case at enquiry stage.</p></div>
+          </div>
+        </div>
+        <div class="wp-faq-item">
+          <button class="wp-faq-question" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+            <span>Can you help if I don't have a title deed yet?</span>
+            <svg class="wp-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <div class="wp-faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5">
+            <div><p>Yes — land titling is one of our advisory services, alongside valuation. If title is unresolved, tell us at enquiry stage so we can advise on the right sequence of steps.</p></div>
+          </div>
+        </div>
+        <div class="wp-faq-item">
+          <button class="wp-faq-question" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+            <span>How much does a valuation cost?</span>
+            <svg class="wp-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <div class="wp-faq-answer" id="faq-a6" role="region" aria-labelledby="faq-q6">
+            <div><p>Fees depend on the property type, size, location, and purpose of the valuation. Share your property details through the request form or WhatsApp and we'll quote before any work begins.</p></div>
+          </div>
+        </div>
+        <div class="wp-faq-item">
+          <button class="wp-faq-question" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">
+            <span>Do banks and lenders accept your valuation reports?</span>
+            <svg class="wp-chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4"/></svg>
+          </button>
+          <div class="wp-faq-answer" id="faq-a7" role="region" aria-labelledby="faq-q7">
+            <div><p>Yes. Reports are reviewed and signed by our Certified Valuer under a valid Surveyors Registration Board practising certificate, which is what banks, courts, and statutory bodies check for before relying on a report.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="wp-contact" id="contact">
+
+    <div class="wp-container">
+      <div class="wp-section-head center reveal">
+        <p class="wp-eyebrow">Get In Touch</p>
+        <h2>Talk to us directly</h2>
+        <p>Prefer to skip the form? Reach the office through any of these.</p>
+      </div>
+      <div class="wp-contact__grid reveal">
+        <div class="wp-contact-card">
+          <div class="icon"><svg class="wp-icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.81.3 1.6.54 2.36a2 2 0 0 1-.45 2.11L8.09 9.09a16 16 0 0 0 6 6l.9-1.11a2 2 0 0 1 2.11-.45c.76.24 1.55.42 2.36.54A2 2 0 0 1 22 16.92z"/></svg></div>
+          <h3>Call or WhatsApp</h3>
+          <p>+256 778 988 978<br>+256 750 626 164</p>
+          <a class="wp-btn wp-btn--primary" href="tel:+256778988978">Call Now</a>
+        </div>
+        <div class="wp-contact-card">
+          <div class="icon"><svg class="wp-icon" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 4l8 8 8-8"/></svg></div>
+          <h3>Email</h3>
+          <p>willpowervs@gmail.com</p>
+          <a class="wp-btn wp-btn--primary" href="mailto:willpowervs@gmail.com">Email Us</a>
+        </div>
+        <div class="wp-contact-card">
+          <div class="icon"><svg class="wp-icon" viewBox="0 0 24 24"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3>Visit The Office</h3>
+          <p>Ashi City Mall, 3rd Floor, Benin Suite<br>Along Kimera Road, Kasubi, Kampala</p>
+          <a class="wp-btn wp-btn--whatsapp" href="https://wa.me/256778988978" target="_blank" rel="noopener">Message Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wp-footer">
+  <div class="wp-container">
+    <div class="wp-footer__grid">
+      <div class="wp-footer__brand">
+        <img id="wpLogoImgFooter" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBTAA7" alt="Will Power Valuers and Surveyors">
+        <p>Certified property valuation, land surveying, and advisory services based in Kasubi, Kampala.</p>
+      </div>
+      <div>
+        <h4>Valuation</h4>
+        <ul>
+          <li><a class="wp-jump" data-target="#v-mortgage" href="#v-mortgage">Mortgage Valuation</a></li>
+          <li><a class="wp-jump" data-target="#v-insurance" href="#v-insurance">Insurance Valuation</a></li>
+          <li><a class="wp-jump" data-target="#v-rating" href="#v-rating">Rating &amp; Property Tax</a></li>
+          <li><a class="wp-jump" data-target="#v-sale" href="#v-sale">Open Market / Sale</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Surveying &amp; Advisory</h4>
+        <ul>
+          <li><a class="wp-jump" data-target="#s-surveying" href="#s-surveying">Land Surveying</a></li>
+          <li><a class="wp-jump" data-target="#s-titling" href="#s-titling">Land Titling</a></li>
+          <li><a class="wp-jump" data-target="#s-diligence" href="#s-diligence">Due Diligence</a></li>
+          <li><a class="wp-jump" data-target="#s-management" href="#s-management">Property Management</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+256778988978">+256 778 988 978</a></li>
+          <li><a href="tel:+256750626164">+256 750 626 164</a></li>
+          <li><a href="mailto:willpowervs@gmail.com">willpowervs@gmail.com</a></li>
+          <li>Ashi City Mall, Kasubi, Kampala</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wp-footer__bottom">
+      <p>&copy; <span id="year"></span> Will Power Valuers and Surveyors. All rights reserved.</p>
+      <p>Certified Valuer: Tumusiime Rodgers</p>
+    </div>
+  </div>
+</footer>
+
+<!-- LIVE CHAT
+     True real-time live chat (with an agent typing indicator, chat history,
+     etc.) needs a third-party service such as Tawk.to or WhatsApp Business
+     Platform's official widget, which requires a separate account. Since
+     the practice already runs its enquiries through WhatsApp, this floating
+     button is that same channel made persistently available from anywhere
+     on the page — the practical equivalent for a site without a backend. -->
+<a class="wp-live-chat" href="https://wa.me/256778988978?text=Hello%20Will%20Power%20Valuers%20and%20Surveyors%2C%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <span class="wp-live-chat__pulse" aria-hidden="true"></span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/><path d="M8.5 8.7c.2-.5.4-.5.7-.5h.5c.2 0 .4 0 .6.4.2.5.7 1.7.7 1.9s0 .3-.1.5c-.2.2-.3.3-.5.5-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.2.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.7.8.2.1.4.2.4.3 0 .2 0 .9-.3 1.6-.3.7-1.6 1.4-2.2 1.4-.6.1-1.1.1-3.6-1-2.9-1.3-4.7-4.2-4.9-4.4-.1-.2-1.1-1.5-1.1-2.9 0-1.4.7-2.1.9-2.4z" fill="var(--parchment)" stroke="none"/></svg>
+  <span class="wp-live-chat__label">Chat with us</span>
+</a>
+
+<script>
+  /* City skyline hero: markers are keyboard-focusable and, on click/Enter,
+     scroll to the section they represent. Buildings and markers already
+     carry <title> tooltips and reveal via CSS animation on load. */
+  /* site search */
+  (function siteSearch(){
+    const toggle = document.getElementById('searchToggle');
+    const overlay = document.getElementById('searchOverlay');
+    const closeBtn = document.getElementById('searchClose');
+    const input = document.getElementById('searchInput');
+    const resultsEl = document.getElementById('searchResults');
+    const emptyEl = document.getElementById('searchEmpty');
+    if(!toggle || !overlay) return;
+
+    const index = [
+      {label:'Mortgage Valuation', grp:'Valuation Services', target:'#v-mortgage', kw:'bank loan mortgage'},
+      {label:'Insurance Valuation', grp:'Valuation Services', target:'#v-insurance', kw:'insurance cover'},
+      {label:'Rating & Property Tax', grp:'Valuation Services', target:'#v-rating', kw:'rating tax property'},
+      {label:'Compensation Valuation', grp:'Valuation Services', target:'#v-compensation', kw:'compensation compulsory acquisition'},
+      {label:'Probate & Estate', grp:'Valuation Services', target:'#v-probate', kw:'probate estate inheritance will'},
+      {label:'Open Market / Sale', grp:'Valuation Services', target:'#v-sale', kw:'sale market price'},
+      {label:'Investment Appraisal', grp:'Surveying & Advisory', target:'#s-investment', kw:'investment appraisal analysis'},
+      {label:'Land Surveying', grp:'Surveying & Advisory', target:'#s-surveying', kw:'surveying theodolite measurement'},
+      {label:'Boundary Opening', grp:'Surveying & Advisory', target:'#s-boundary', kw:'boundary opening beacons'},
+      {label:'Land Titling', grp:'Surveying & Advisory', target:'#s-titling', kw:'titling title deed'},
+      {label:'Due Diligence', grp:'Surveying & Advisory', target:'#s-diligence', kw:'due diligence checks'},
+      {label:'Physical Planning', grp:'Surveying & Advisory', target:'#s-planning', kw:'planning site plan'},
+      {label:'Property Management', grp:'Surveying & Advisory', target:'#s-management', kw:'management tenants'},
+      {label:'Architectural Services', grp:'Surveying & Advisory', target:'#s-architecture', kw:'architecture design'},
+      {label:'Request a Valuation', grp:'Get Started', target:'#wizard', kw:'request valuation form wizard whatsapp'},
+      {label:'How It Works', grp:'Get Started', target:'#process', kw:'process steps enquiry inspection'},
+      {label:'About The Practice', grp:'About', target:'#about', kw:'about certified valuer'},
+      {label:'Our Team', grp:'About', target:'#team', kw:'team people staff'},
+      {label:'Contact', grp:'About', target:'#contact', kw:'contact phone email address ashi city mall kasubi'},
+      {label:'What is a certified valuation?', grp:'FAQ', target:'#faq-q1', kw:'certified valuation what is'},
+      {label:'How long does a valuation take?', grp:'FAQ', target:'#faq-q2', kw:'how long time duration'},
+      {label:'Which areas do you cover?', grp:'FAQ', target:'#faq-q3', kw:'areas covered kampala location'},
+      {label:'What documents do I need?', grp:'FAQ', target:'#faq-q4', kw:'documents needed required'},
+      {label:"Don't have a title deed yet?", grp:'FAQ', target:'#faq-q5', kw:'title deed titling'},
+      {label:'How much does it cost?', grp:'FAQ', target:'#faq-q6', kw:'cost price fee how much'},
+      {label:'Do banks accept your reports?', grp:'FAQ', target:'#faq-q7', kw:'bank accept lender report'}
+    ];
+
+    function render(items){
+      resultsEl.innerHTML = items.map(it =>
+        `<li><a href="${it.target}" data-target="${it.target}"><span class="grp">${it.grp}</span>${it.label}</a></li>`
+      ).join('');
+      emptyEl.hidden = items.length > 0;
+    }
+
+    function search(q){
+      q = q.trim().toLowerCase();
+      if(!q){ render(index.slice(0, 8)); return; }
+      render(index.filter(it => (it.label + ' ' + it.kw).toLowerCase().includes(q)));
+    }
+
+    function open(){
+      overlay.hidden = false;
+      toggle.setAttribute('aria-expanded', 'true');
+      search('');
+      setTimeout(() => input.focus(), 30);
+    }
+    function close(){
+      overlay.hidden = true;
+      toggle.setAttribute('aria-expanded', 'false');
+      input.value = '';
+    }
+
+    toggle.addEventListener('click', open);
+    closeBtn.addEventListener('click', close);
+    overlay.addEventListener('click', (e) => { if(e.target === overlay) close(); });
+    document.addEventListener('keydown', (e) => { if(e.key === 'Escape' && !overlay.hidden) close(); });
+    input.addEventListener('input', () => search(input.value));
+
+    resultsEl.addEventListener('click', (e) => {
+      const a = e.target.closest('a');
+      if(!a) return;
+      e.preventDefault();
+      const targetSel = a.dataset.target;
+      close();
+      if(targetSel.startsWith('#faq-q')){
+        const btn = document.querySelector(targetSel);
+        if(btn){
+          const item = btn.closest('.wp-faq-item');
+          if(item && !item.classList.contains('is-open')){
+            item.classList.add('is-open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+          setTimeout(() => item.scrollIntoView({ behavior: 'smooth', block: 'center' }), 150);
+        }
+        return;
+      }
+      const target = document.querySelector(targetSel);
+      if(target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 150);
+    });
+  })();
+
+  /* FAQ accordion */
+  document.querySelectorAll('.wp-faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.wp-faq-item');
+      const open = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  });
+
+  (function cityMarkers(){
+    const markers = document.querySelectorAll('.city-marker');
+    if(!markers.length) return;
+    const targets = ['#contact', '#about', '#valuation'];
+    markers.forEach((m, i) => {
+      const target = document.querySelector(targets[i % targets.length]);
+      if(!target) return;
+      const go = () => target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      m.style.cursor = 'pointer';
+      m.addEventListener('click', go);
+      m.addEventListener('keydown', (e) => {
+        if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); go(); }
+      });
+    });
+  })();
+
+  (function shareLogoImage(){
+    /* Reuse the single embedded logo image for the footer logo and the
+       favicon, instead of shipping the same ~22KB base64 image three times
+       in the page source. */
+    const master = document.getElementById('wpLogoImg');
+    if(!master) return;
+    const dataUri = master.getAttribute('src');
+    const footerLogo = document.getElementById('wpLogoImgFooter');
+    if(footerLogo) footerLogo.setAttribute('src', dataUri);
+    const favicon = document.getElementById('wpFavicon');
+    if(favicon) favicon.setAttribute('href', dataUri);
+  })();
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* mobile menu */
+  const menuToggle = document.getElementById('menuToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuToggle.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('is-open');
+    menuToggle.classList.toggle('is-active', isOpen);
+    menuToggle.setAttribute('aria-expanded', isOpen);
+  });
+  document.querySelectorAll('.wp-mobile-trigger').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const sub = document.getElementById(btn.dataset.sub);
+      const open = sub.classList.toggle('is-open');
+      btn.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', open);
+    });
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileMenu.classList.remove('is-open');
+      menuToggle.classList.remove('is-active');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* smooth jump + highlight flash for mega/dropdown/footer links */
+  document.querySelectorAll('.wp-jump').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const target = document.querySelector(link.dataset.target);
+      if(!target) return;
+      target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+      target.classList.remove('wp-flash');
+      void target.offsetWidth;
+      target.classList.add('wp-flash');
+    });
+  });
+
+  /* scroll reveal */
+  const revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduceMotion){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  }
+
+  /* animated counters */
+  const counters = document.querySelectorAll('[data-count]');
+  const countIo = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        const el = entry.target;
+        const target = parseInt(el.dataset.count, 10);
+        if(reduceMotion){ el.textContent = target; countIo.unobserve(el); return; }
+        let current = 0;
+        const step = Math.max(1, Math.round(target / 30));
+        const tick = () => {
+          current += step;
+          if(current >= target){ el.textContent = target; return; }
+          el.textContent = current;
+          requestAnimationFrame(tick);
+        };
+        tick();
+        countIo.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+  counters.forEach(el => countIo.observe(el));
+
+  /* ===== Valuation Request Wizard ===== */
+  const wizardData = { propertyType:'', purpose:'', location:'', size:'', notes:'', name:'', phone:'' };
+  let step = 0;
+  const totalSteps = 5;
+  const track = document.getElementById('wizardTrack');
+  const barFill = document.getElementById('barFill');
+  const stepLabel = document.getElementById('stepLabel');
+  const backBtn = document.getElementById('backBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const sendBtn = document.getElementById('sendBtn');
+  const wizardError = document.getElementById('wizardError');
+  const summaryBox = document.getElementById('summaryBox');
+
+  document.querySelectorAll('.wp-choice-grid').forEach(grid => {
+    grid.querySelectorAll('.wp-choice').forEach(btn => {
+      btn.addEventListener('click', () => {
+        grid.querySelectorAll('.wp-choice').forEach(b => b.classList.remove('is-selected'));
+        btn.classList.add('is-selected');
+        wizardData[grid.dataset.group] = btn.dataset.value;
+        wizardError.textContent = '';
+      });
+    });
+  });
+
+  function renderSummary(){
+    summaryBox.innerHTML = `
+      <div class="wp-summary__row"><span class="k">Property Type</span><span class="wp-summary__vwrap"><span class="v">${wizardData.propertyType || '—'}</span><button type="button" class="wp-summary__edit" data-step="0">Edit</button></span></div>
+      <div class="wp-summary__row"><span class="k">Purpose</span><span class="wp-summary__vwrap"><span class="v">${wizardData.purpose || '—'}</span><button type="button" class="wp-summary__edit" data-step="1">Edit</button></span></div>
+      <div class="wp-summary__row"><span class="k">Location</span><span class="wp-summary__vwrap"><span class="v">${wizardData.location || '—'}</span><button type="button" class="wp-summary__edit" data-step="2">Edit</button></span></div>
+      <div class="wp-summary__row"><span class="k">Size</span><span class="wp-summary__vwrap"><span class="v">${wizardData.size || '—'}</span><button type="button" class="wp-summary__edit" data-step="2">Edit</button></span></div>
+      <div class="wp-summary__row"><span class="k">Notes</span><span class="wp-summary__vwrap"><span class="v">${wizardData.notes || '—'}</span><button type="button" class="wp-summary__edit" data-step="2">Edit</button></span></div>
+      <div class="wp-summary__row"><span class="k">Name</span><span class="wp-summary__vwrap"><span class="v">${wizardData.name || '—'}</span><button type="button" class="wp-summary__edit" data-step="3">Edit</button></span></div>
+      <div class="wp-summary__row"><span class="k">Phone</span><span class="wp-summary__vwrap"><span class="v">${wizardData.phone || '—'}</span><button type="button" class="wp-summary__edit" data-step="3">Edit</button></span></div>
+    `;
+    summaryBox.querySelectorAll('.wp-summary__edit').forEach(btn => {
+      btn.addEventListener('click', () => goToStep(parseInt(btn.dataset.step, 10)));
+    });
+  }
+
+  function goToStep(next){
+    track.style.transform = `translateX(-${next * 100}%)`;
+    stepLabel.textContent = `Step ${next + 1} of ${totalSteps}`;
+    barFill.style.width = `${((next + 1) / totalSteps) * 100}%`;
+    backBtn.style.visibility = next === 0 ? 'hidden' : 'visible';
+    nextBtn.style.display = next === totalSteps - 1 ? 'none' : 'inline-flex';
+    sendBtn.style.display = next === totalSteps - 1 ? 'inline-flex' : 'none';
+    wizardError.textContent = '';
+    if(next === totalSteps - 1){ renderSummary(); }
+    step = next;
+  }
+
+  function validateStep(){
+    if(step === 0 && !wizardData.propertyType){ wizardError.textContent = 'Please choose a property type.'; return false; }
+    if(step === 1 && !wizardData.purpose){ wizardError.textContent = 'Please choose a purpose.'; return false; }
+    if(step === 2){
+      wizardData.location = document.getElementById('wLocation').value.trim();
+      wizardData.size = document.getElementById('wSize').value.trim();
+      wizardData.notes = document.getElementById('wNotes').value.trim();
+      if(!wizardData.location){ wizardError.textContent = 'Please tell us the property location.'; return false; }
+    }
+    if(step === 3){
+      wizardData.name = document.getElementById('wName').value.trim();
+      wizardData.phone = document.getElementById('wPhone').value.trim();
+      if(!wizardData.name || !wizardData.phone){ wizardError.textContent = 'Please fill in your name and phone number.'; return false; }
+    }
+    return true;
+  }
+
+  nextBtn.addEventListener('click', () => {
+    if(!validateStep()) return;
+    if(step < totalSteps - 1) goToStep(step + 1);
+  });
+  backBtn.addEventListener('click', () => { if(step > 0) goToStep(step - 1); });
+
+  function buildWhatsAppLink(){
+    const lines = [
+      `Hello Will Power Valuers and Surveyors, I would like to request a valuation.`,
+      `Property type: ${wizardData.propertyType}`,
+      `Purpose: ${wizardData.purpose}`,
+      `Location: ${wizardData.location}`,
+      `Size: ${wizardData.size || 'N/A'}`,
+      `Notes: ${wizardData.notes || 'N/A'}`,
+      `Name: ${wizardData.name}`,
+      `Phone: ${wizardData.phone}`
+    ];
+    const text = encodeURIComponent(lines.join('\n'));
+    return `https://wa.me/256778988978?text=${text}`;
+  }
+  sendBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+    if(!wizardData.name || !wizardData.phone){
+      wizardError.textContent = 'Please complete your contact details before sending.';
+      goToStep(3);
+      return;
+    }
+    window.open(buildWhatsAppLink(), '_blank', 'noopener');
+  });
+
+  goToStep(0);
+</script>
+
+</body>
+</html>
